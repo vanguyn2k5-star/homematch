@@ -1,0 +1,27 @@
+.design-comparison-page {
+  background-color: #f8f9fa; /* Light gray background to match image */
+  min-height: 100vh;
+  padding-top: 16px;
+}
+
+.dc-main-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* Reusable Card Style */
+.dc-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid #eaeaea;
+  padding: 24px;
+}
+
+@media (max-width: 1024px) {
+  .dc-main-layout {
+    grid-template-columns: 1fr;
+  }
+}

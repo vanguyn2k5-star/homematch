@@ -1,0 +1,65 @@
+.pd-loan-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.pd-loan-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.pd-loan-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.pd-loan-label {
+  color: #64748B;
+}
+
+.pd-loan-val {
+  color: #0F172A;
+  font-weight: 500;
+}
+
+.pd-loan-input-row {
+  margin-top: 4px;
+}
+
+.pd-loan-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #E2E8F0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #0F172A;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #FFFFFF;
+}
+
+.pd-loan-result {
+  background-color: #ECFDF5; /* Light green */
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pd-loan-result-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #065F46;
+}
+
+.pd-loan-result-val {
+  font-size: 15px;
+  font-weight: 700;
+  color: #10B981;
+}

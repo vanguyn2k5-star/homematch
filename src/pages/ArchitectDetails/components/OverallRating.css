@@ -1,0 +1,79 @@
+.or-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.or-score-wrap {
+  display: flex;
+  align-items: baseline;
+}
+
+.or-score {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1;
+}
+
+.or-max {
+  font-size: 16px;
+  color: #64748B;
+  margin-left: 2px;
+}
+
+.or-stars-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.or-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.or-reviews {
+  font-size: 11px;
+  color: #64748B;
+}
+
+.or-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.or-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.or-bar-labels {
+  width: 120px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #475569;
+}
+
+.or-bar-val {
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.or-progress-bg {
+  flex: 1;
+  height: 6px;
+  background: #E2E8F0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.or-progress-fill {
+  height: 100%;
+  background: #3B82F6;
+  border-radius: 3px;
+}

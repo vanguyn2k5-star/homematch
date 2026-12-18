@@ -1,0 +1,188 @@
+/* ============================================
+   COMPARISON STEPPER — PREMIUM DESIGN
+   ============================================ */
+
+.dc-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding: 24px 32px;
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+/* ---- Step Item ---- */
+.stepper-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.stepper-icon-wrap {
+  position: relative;
+}
+
+.stepper-num {
+  display: none; /* Hidden, we use the icon instead */
+}
+
+/* ---- Ring (outer circle) ---- */
+.stepper-ring {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.stepper-ring.completed {
+  background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.3);
+}
+
+.stepper-ring.active {
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
+  animation: stepPulse 2s ease-in-out infinite;
+}
+
+.stepper-ring.pending {
+  background: #F1F5F9;
+  color: #94A3B8;
+  border: 2px dashed #CBD5E1;
+}
+
+@keyframes stepPulse {
+  0%, 100% { box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3); }
+  50% { box-shadow: 0 4px 20px rgba(245, 158, 11, 0.5); }
+}
+
+.stepper-icon-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---- Check overlay (small green badge on completed) ---- */
+.stepper-check-overlay {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #10B981;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  z-index: 2;
+}
+
+/* ---- Text ---- */
+.stepper-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stepper-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.stepper-status {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.stepper-status.completed {
+  color: #10B981;
+}
+
+.stepper-status.active {
+  color: #F59E0B;
+}
+
+.stepper-status.pending {
+  color: #94A3B8;
+}
+
+.stepper-item.pending .stepper-title {
+  color: #94A3B8;
+}
+
+/* ---- Connector ---- */
+.stepper-connector {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+  padding: 0 4px;
+}
+
+.connector-line {
+  width: 28px;
+  height: 2px;
+  border-radius: 2px;
+  background: #E2E8F0;
+  position: relative;
+  overflow: hidden;
+}
+
+.stepper-connector.done .connector-line {
+  background: #3B82F6;
+}
+
+.stepper-connector.half .connector-line {
+  background: linear-gradient(90deg, #F59E0B 50%, #E2E8F0 50%);
+}
+
+.connector-arrow {
+  color: #CBD5E1;
+  flex-shrink: 0;
+}
+
+.stepper-connector.done .connector-arrow {
+  color: #3B82F6;
+}
+
+.stepper-connector.half .connector-arrow {
+  color: #F59E0B;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1200px) {
+  .dc-stepper {
+    padding: 20px 24px;
+    gap: 8px;
+  }
+  .stepper-title {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .dc-stepper {
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .stepper-item {
+    flex-shrink: 0;
+  }
+}

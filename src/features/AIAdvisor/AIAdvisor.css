@@ -1,0 +1,417 @@
+.ai-advisor-section {
+  padding: 0 0 60px;
+}
+
+.ai-advisor-container {
+  background: #131B2D;
+  border-radius: 20px;
+  padding: 16px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.ai-advisor-container::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 80% 50%, rgba(0, 136, 255, 0.08) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.ai-content {
+  flex: 1;
+  max-width: 650px;
+  color: #fff;
+  position: relative;
+  z-index: 2;
+}
+
+.ai-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  background: rgba(222, 184, 120, 0.1);
+  padding: 6px 16px;
+  border-radius: 50px;
+  border: 1px solid rgba(222, 184, 120, 0.5);
+  box-shadow: 0 0 15px rgba(222, 184, 120, 0.2), inset 0 0 8px rgba(222, 184, 120, 0.1);
+  animation: pulse-border 2s ease-in-out infinite alternate;
+}
+
+.ai-badge span {
+  background: linear-gradient(
+    90deg,
+    #DEB878 0%,
+    #FFF3B0 25%,
+    #DEB878 50%,
+    #FFF3B0 75%,
+    #DEB878 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shine 3s linear infinite;
+}
+
+.sparkle-icon {
+  animation: twinkle 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@keyframes pulse-border {
+  from {
+    box-shadow: 0 0 5px rgba(222, 184, 120, 0.2), inset 0 0 5px rgba(222, 184, 120, 0.1);
+    border-color: rgba(222, 184, 120, 0.3);
+  }
+  to {
+    box-shadow: 0 0 20px rgba(255, 243, 176, 0.4), inset 0 0 10px rgba(222, 184, 120, 0.2);
+    border-color: rgba(255, 243, 176, 0.7);
+  }
+}
+
+@keyframes twinkle {
+  from {
+    transform: scale(0.9) rotate(0deg);
+    opacity: 0.8;
+    filter: drop-shadow(0 0 2px #DEB878);
+  }
+  to {
+    transform: scale(1.1) rotate(5deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 8px #FFF3B0);
+  }
+}
+
+.ai-title {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  margin-bottom: 12px !important;
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 10px rgba(255, 255, 255, 0.1) !important;
+}
+
+.ai-desc {
+  font-size: 14px !important;
+  color: #F8FAFC !important;
+  line-height: 1.6 !important;
+  margin-bottom: 24px !important;
+  font-weight: 400 !important;
+}
+
+.ai-features {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ai-feature {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px 14px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #FFF;
+  white-space: nowrap;
+}
+
+.ai-actions {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #DEB878, #B88E4B);
+  color: #fff;
+  font-weight: 500;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(222, 184, 120, 0.4);
+}
+
+.btn-secondary {
+  color: #DEB878;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  color: #FFF;
+  transform: translateX(4px);
+}
+
+.ai-visual {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Chat Interface Mockup */
+.chat-interface {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 16px 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  transform: scale(0.85);
+  transform-origin: center right;
+  margin-right: -20px;
+  margin-top: -20px;
+  margin-bottom: -20px;
+}
+
+.chat-msg {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.chat-msg:last-child {
+  margin-bottom: 0;
+}
+
+.user-msg {
+  justify-content: flex-end;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #1E293B;
+  margin-top: 4px;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.msg-bubble {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 14px 16px;
+  border-radius: 12px;
+  border-top-left-radius: 4px;
+  font-size: 13px;
+  color: #E2E8F0;
+  line-height: 1.6;
+  max-width: 85%;
+}
+
+.user-msg .msg-bubble {
+  background: #005EEA;
+  color: #fff;
+  border-radius: 12px;
+  border-bottom-right-radius: 4px;
+  position: relative;
+}
+
+.gold-coin {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  background: #DEB878;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.msg-images {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.msg-images img {
+  width: 65px;
+  height: 65px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.ai-atom-container {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -15px; /* Nudged inwards slightly more */
+}
+
+.ai-atom-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: lighten; /* Drops the dark background perfectly */
+  -webkit-mask-image: radial-gradient(circle, black 50%, transparent 70%);
+  mask-image: radial-gradient(circle, black 50%, transparent 70%);
+}
+
+/* ============================================================
+   AI ADVISOR RESPONSIVE & MOBILE-FIRST SYSTEM
+   ============================================================ */
+
+@media (max-width: 992px) {
+  .ai-advisor-section {
+    padding: 24px 0 32px;
+  }
+
+  .ai-advisor-container {
+    flex-direction: column;
+    padding: 24px 16px;
+    border-radius: 18px;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .ai-content {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ai-title {
+    font-size: clamp(20px, 5.5vw, 26px);
+    line-height: 1.3;
+    margin-bottom: 10px;
+  }
+
+  .ai-title br {
+    display: none;
+  }
+
+  .ai-desc {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+  }
+
+  .ai-desc br {
+    display: none;
+  }
+
+  .ai-features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .ai-feature {
+    font-size: 12px;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .ai-actions {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .ai-actions a {
+    width: 100%;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+  .ai-visual {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chat-interface {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .ai-atom-container {
+    display: none; /* Hide decorative atom on mobile to save vertical space */
+  }
+
+  .msg-bubble {
+    font-size: 12px;
+    max-width: 90%;
+    text-align: left;
+  }
+
+  .msg-images {
+    justify-content: flex-start;
+  }
+
+  .msg-images img {
+    width: 55px;
+    height: 55px;
+  }
+}

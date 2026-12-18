@@ -1,0 +1,267 @@
+.architects-sidebar {
+  background-color: #fff;
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  padding: 24px;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.sidebar-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+}
+
+.clear-filter-btn {
+  background: none;
+  border: none;
+  color: #64748B;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.clear-filter-btn:hover {
+  color: #0F172A;
+  text-decoration: underline;
+}
+
+.filter-section {
+  margin-bottom: 28px;
+}
+
+.filter-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 12px 0;
+}
+
+/* Checkboxes */
+.checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #475569;
+  cursor: pointer;
+  position: relative;
+  padding-left: 28px;
+  user-select: none;
+}
+
+.checkbox-item input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  height: 18px;
+  width: 18px;
+  background-color: #fff;
+  border: 1px solid #CBD5E1;
+  border-radius: 4px;
+}
+
+.checkbox-item:hover input ~ .checkmark {
+  border-color: #94A3B8;
+}
+
+.checkbox-item input:checked ~ .checkmark {
+  background-color: #0F172A;
+  border-color: #0F172A;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.checkbox-item input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.checkbox-item .checkmark:after {
+  left: 6px;
+  top: 2px;
+  width: 4px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Select */
+.select-wrapper {
+  position: relative;
+}
+
+.filter-select {
+  width: 100%;
+  appearance: none;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  padding: 10px 36px 10px 12px;
+  font-size: 14px;
+  color: #475569;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #94A3B8;
+}
+
+.select-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748B;
+  pointer-events: none;
+}
+
+/* Range Slider */
+.range-slider-container {
+  padding-top: 8px;
+}
+
+.range-track {
+  height: 4px;
+  background-color: #E2E8F0;
+  border-radius: 2px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.range-fill {
+  position: absolute;
+  height: 100%;
+  background-color: #D97706;
+  border-radius: 2px;
+}
+
+.range-thumb {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 16px;
+  height: 16px;
+  background-color: #fff;
+  border: 2px solid #D97706;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #64748B;
+}
+
+/* Experience Chips */
+.experience-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exp-chip {
+  background-color: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.exp-chip:hover {
+  border-color: #94A3B8;
+}
+
+.exp-chip.active {
+  background-color: #0F172A;
+  color: #fff;
+  border-color: #0F172A;
+}
+
+/* Stars */
+.stars-row {
+  display: flex;
+  margin-right: 8px;
+}
+
+.rating-text {
+  font-size: 13px;
+  color: #64748B;
+}
+
+/* Actions */
+.filter-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.btn-apply-filter {
+  flex: 1;
+  background-color: #0F172A;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-apply-filter:hover {
+  background-color: #1E293B;
+}
+
+.btn-clear-all {
+  flex: 1;
+  background-color: transparent;
+  color: #64748B;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-clear-all:hover {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}

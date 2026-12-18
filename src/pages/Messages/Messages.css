@@ -1,0 +1,138 @@
+/* ============================================================
+   MESSAGES PAGE - FIXED VIEWPORT & INTERNAL SCROLLING (DẠNG TRÔI)
+   ============================================================ */
+
+/* 1. Page container: strictly locked to 100vh viewport */
+.messages-page {
+  height: 100vh !important;
+  max-height: 100vh !important;
+  width: 100vw;
+  max-width: 100vw;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: #F8FAFC;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+/* 2. Top header: fixed height, non-shrinking */
+.messages-page .dbh-header {
+  flex-shrink: 0 !important;
+  height: 65px;
+  min-height: 65px;
+  max-height: 65px;
+  position: relative !important;
+  top: 0 !important;
+  z-index: 50;
+  box-sizing: border-box;
+  border-bottom: 1px solid #E2E8F0;
+  background: #FFFFFF;
+}
+
+/* 3. Messages body: fills remaining viewport, row layout */
+.messages-body {
+  flex: 1 1 0% !important;
+  min-height: 0 !important;
+  height: calc(100vh - 65px) !important;
+  max-height: calc(100vh - 65px) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  overflow: hidden !important;
+  background: #FFFFFF;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 4. Sidebar within messages: locked height, internal scroll */
+.messages-body .db-sidebar {
+  top: 0 !important;
+  height: 100% !important;
+  max-height: 100% !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  flex-shrink: 0 !important;
+  border-right: 1px solid #E2E8F0;
+  box-sizing: border-box;
+  background: #FFFFFF;
+}
+
+/* 5. Direct children fill 100% of height and don't expand body */
+.messages-body > * {
+  height: 100% !important;
+  max-height: 100% !important;
+  min-height: 0 !important;
+  box-sizing: border-box;
+}
+
+/* 6. Universal smooth scrollbars for message components */
+.messages-body *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.messages-body *::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.messages-body *::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+
+.messages-body *::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  /* On medium screens, collapse sidebar to give chat full room */
+  .messages-body .db-sidebar {
+    width: 72px !important;
+  }
+  .messages-body .db-sidebar span:not(.db-sidebar-badge),
+  .messages-body .db-sidebar .db-sidebar-divider {
+    display: none !important;
+  }
+  .messages-body .db-sidebar-item {
+    justify-content: center !important;
+    padding: 12px 8px !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .messages-body .db-sidebar {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .messages-body .msg-details-container {
+    display: none !important;
+  }
+  .messages-body.no-active-chat .msg-list-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    flex: 1 !important;
+    display: flex !important;
+  }
+  .messages-body.no-active-chat .chat-area-container {
+    display: none !important;
+  }
+  .messages-body.has-active-chat .msg-list-container {
+    display: none !important;
+  }
+  .messages-body.has-active-chat .chat-area-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    flex: 1 !important;
+    display: flex !important;
+  }
+}

@@ -1,0 +1,158 @@
+.matched-areas-section {
+  background: transparent;
+  margin-bottom: 24px;
+}
+
+.ma-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.ma-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.ma-card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transform: translateY(-2px);
+  border-color: #CBD5E1;
+}
+
+.ma-card-image {
+  position: relative;
+  height: 140px;
+}
+
+.ma-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ma-card-overlay {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ma-name-tag {
+  background: rgba(15, 23, 42, 0.7);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+}
+
+.ma-match-tag {
+  background: rgba(255, 255, 255, 0.9);
+  color: #10B981;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+}
+
+.ma-card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ma-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.ma-icon {
+  width: 28px;
+  height: 28px;
+  background: #EFF6FF;
+  color: #3B82F6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ma-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0;
+}
+
+.ma-price-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #64748B;
+  margin-bottom: 16px;
+}
+
+.ma-price-lbl {
+  color: #94A3B8;
+}
+
+.ma-price-item strong {
+  color: #1E293B;
+  font-weight: 600;
+}
+
+.ma-price-dot {
+  color: #CBD5E1;
+}
+
+.ma-divider {
+  height: 1px;
+  background: #E2E8F0;
+  margin-bottom: 16px;
+}
+
+.ma-highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ma-highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.ma-highlights li .text-green {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1200px) {
+  .ma-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .ma-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}

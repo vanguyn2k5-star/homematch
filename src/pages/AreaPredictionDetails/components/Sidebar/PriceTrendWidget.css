@@ -1,0 +1,134 @@
+.ptw-tabs-modern {
+  display: flex;
+  background: #F1F5F9;
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 24px;
+}
+.ptw-tab-modern {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 8px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748B;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.ptw-tab-modern.active {
+  background: #FFFFFF;
+  color: #10B981;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.ptw-highlight-modern {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.ptw-pct-modern {
+  font-size: 32px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #10B981, #059669);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.ptw-cmp-modern {
+  font-size: 14px;
+  color: #475569;
+  font-weight: 500;
+}
+
+.ptw-chart-wrap-modern {
+  position: relative;
+  padding-bottom: 24px;
+  margin-top: 10px;
+}
+.ptw-y-axis-label-modern {
+  font-size: 11px;
+  color: #94A3B8;
+  position: absolute;
+  top: -16px;
+  left: 0;
+}
+
+.ptw-chart-inner-modern {
+  position: relative;
+  height: 160px;
+  display: flex;
+}
+.ptw-svg-modern {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ptw-y-axis-modern {
+  position: absolute;
+  left: -10px;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #94A3B8;
+  transform: translateX(-100%);
+  text-align: right;
+  height: 100%;
+}
+.ptw-y-axis-modern span {
+  transform: translateY(-50%);
+}
+.ptw-y-axis-modern span:last-child {
+  transform: translateY(0);
+}
+.ptw-y-axis-modern span:first-child {
+  transform: translateY(-100%);
+}
+
+.ptw-x-axis-modern {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #64748B;
+  padding-top: 12px;
+}
+
+/* Tooltip */
+.ptw-tooltip {
+  position: absolute;
+  background: #1E293B;
+  color: #FFFFFF;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  pointer-events: none;
+  transform: translate(-50%, -120%);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  white-space: nowrap;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.2s, left 0.1s, top 0.1s;
+}
+.ptw-tooltip.visible {
+  opacity: 1;
+}
+.ptw-tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 8px;
+  height: 8px;
+  background: #1E293B;
+}

@@ -1,0 +1,117 @@
+.ld-seller-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ld-seller-badge {
+  background-color: #ECFDF5;
+  color: #059669;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ld-seller-profile {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.ld-seller-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ld-seller-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ld-seller-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+}
+
+.ld-seller-meta {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.ld-seller-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.ld-rating-score {
+  font-size: 14px;
+  font-weight: 700;
+  color: #F97316;
+}
+
+.ld-rating-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.ld-rating-count {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.ld-seller-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.ld-seller-stat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.ld-seller-stat-label {
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ld-seller-stat-val {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.ld-btn-seller-more {
+  width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #334155;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ld-btn-seller-more:hover {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}

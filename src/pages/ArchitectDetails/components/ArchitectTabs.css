@@ -1,0 +1,74 @@
+.architect-tabs {
+  background: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 0 40px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  transition: box-shadow 0.3s ease;
+}
+
+.architect-tabs.sticky {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.at-container {
+  display: flex;
+  gap: 32px;
+  position: relative;
+}
+
+.at-tab-btn {
+  background: none;
+  border: none;
+  padding: 16px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748B;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.25s ease;
+  white-space: nowrap;
+}
+
+.at-tab-btn:hover {
+  color: #0F172A;
+}
+
+.at-tab-btn.active {
+  color: #3B82F6;
+}
+
+/* Sliding indicator bar */
+.at-indicator {
+  position: absolute;
+  bottom: -1px;
+  height: 2.5px;
+  background: #3B82F6;
+  border-radius: 2px 2px 0 0;
+  transition: left 0.35s cubic-bezier(0.4, 0, 0.2, 1), width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+/* Remove the old ::after pseudo-element since we now use the sliding indicator */
+.at-tab-btn.active::after {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .architect-tabs {
+    padding: 0 16px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .at-container {
+    gap: 20px;
+    min-width: max-content;
+  }
+
+  .at-tab-btn {
+    font-size: 13px;
+    padding: 12px 0;
+  }
+}

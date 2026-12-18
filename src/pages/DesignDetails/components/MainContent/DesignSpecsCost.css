@@ -1,0 +1,217 @@
+.dd-v2-specs-cost-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.dd-v2-specs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #E2E8F0;
+}
+
+.spec-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.spec-name {
+  color: #64748B;
+}
+
+.spec-val {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.dd-v2-block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.dd-v2-block-header .dd-v2-block-title {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-icon-only {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #64748B;
+}
+
+.dd-v2-cost-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 4px;
+}
+
+.dd-v2-cost-note {
+  font-size: 12px;
+  color: #94A3B8;
+  margin: 0 0 24px 0;
+}
+
+.dd-v2-cost-chart-area {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.dd-v2-pie-chart {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+}
+
+.circular-chart {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 250px;
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #F1F5F9;
+  stroke-width: 3.8;
+}
+
+.circle {
+  fill: none;
+  stroke-width: 3.8;
+  stroke-linecap: round;
+  animation: progress 1s ease-out forwards;
+}
+
+.dd-v2-chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  justify-content: space-between;
+}
+
+.legend-item .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.legend-name {
+  color: #475569;
+  flex: 1;
+  white-space: nowrap;
+}
+
+.legend-val {
+  color: #0F172A;
+  font-weight: 500;
+  text-align: right;
+  margin-right: 12px;
+  white-space: nowrap;
+}
+
+.legend-pct {
+  color: #64748B;
+  width: 24px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.btn-calc-detail {
+  width: 100%;
+  padding: 10px;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-calc-detail:hover {
+  background-color: #F1F5F9;
+}
+
+.dd-v2-docs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.doc-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #E2E8F0;
+}
+
+.doc-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.doc-icon {
+  width: 32px;
+  height: 32px;
+  background-color: #F8FAFC;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.doc-name {
+  font-size: 13px;
+  color: #334155;
+  flex: 1;
+}
+
+.doc-count {
+  font-size: 13px;
+  font-weight: 500;
+  color: #0F172A;
+}
+
+@media (max-width: 900px) {
+  .dd-v2-specs-cost-grid {
+    grid-template-columns: 1fr;
+  }
+}

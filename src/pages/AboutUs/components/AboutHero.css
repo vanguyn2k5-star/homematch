@@ -1,0 +1,123 @@
+.about-hero {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 40px 0;
+  margin-top: -80px; /* Offset for header */
+  padding-top: 140px; /* Space for transparent header */
+}
+
+.about-hero-bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 65%;
+  height: 100%;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 20%);
+  mask-image: linear-gradient(to right, transparent 0%, black 20%);
+}
+
+.about-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-hero-gradient {
+  display: none;
+}
+
+.relative-z {
+  position: relative;
+  z-index: 10;
+}
+
+.about-hero-content {
+  max-width: 650px;
+}
+
+.about-hero-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 24px;
+}
+
+.about-hero-subtitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+
+.about-hero-desc {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 48px;
+  max-width: 550px;
+}
+
+.about-hero-stats {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hero-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #FFF7ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hero-stat-text h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 2px 0;
+}
+
+.hero-stat-text p {
+  font-size: 11px;
+  color: #475569;
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .about-hero-bg {
+    width: 100%;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 40%);
+    mask-image: linear-gradient(to right, transparent 0%, black 40%);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero-bg {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 40%);
+    mask-image: linear-gradient(to bottom, transparent 0%, black 40%);
+  }
+  .about-hero-stats {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}

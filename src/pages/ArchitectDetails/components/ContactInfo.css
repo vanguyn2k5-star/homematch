@@ -1,0 +1,57 @@
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.contact-item .text-muted {
+  color: #94A3B8;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.contact-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.contact-btn.primary {
+  background: #0F172A;
+  color: #FFFFFF;
+  border: none;
+}
+
+.contact-btn.primary:hover {
+  background: #1E293B;
+}
+
+.contact-btn.outline {
+  background: #FFFFFF;
+  color: #3B82F6;
+  border: 1px solid #BFDBFE;
+}
+
+.contact-btn.outline:hover {
+  background: #EFF6FF;
+}

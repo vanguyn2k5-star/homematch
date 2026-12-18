@@ -1,0 +1,10 @@
+.checkout-failure-page {
+  background-color: #F8FAFC;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-failure-page .csm-container {
+  flex: 1;
+}

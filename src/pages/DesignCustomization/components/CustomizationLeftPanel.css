@@ -1,0 +1,423 @@
+.lp-card {
+  background: #fff;
+  border: 1px solid #EAEAEA;
+  border-radius: 12px;
+  padding: 24px 20px;
+}
+
+.lp-main-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 20px 0;
+}
+
+/* ===== Block ===== */
+.lp-block {
+  margin-bottom: 22px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.lp-block:last-of-type {
+  border-bottom: none;
+  margin-bottom: 12px;
+  padding-bottom: 0;
+}
+
+.lp-block-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 12px 0;
+}
+
+/* ===== Grid / Fields ===== */
+.lp-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.lp-row-area {
+  display: grid;
+  grid-template-columns: 55% calc(45% - 12px);
+  gap: 12px;
+}
+
+.lp-row-floors {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 12px;
+}
+
+.lp-mt-12 { margin-top: 12px; }
+.lp-mb-10 { margin-bottom: 10px; }
+
+.lp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.lp-label {
+  font-size: 11px;
+  color: #888;
+  font-weight: 500;
+}
+
+/* ===== Inputs ===== */
+.lp-input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  height: 36px;
+  padding: 0 10px;
+  background: #fff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.area-group {
+  gap: 4px;
+}
+
+.lp-inp {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111;
+  text-align: center;
+  min-width: 0;
+  background: transparent;
+}
+
+.area-x {
+  color: #bbb;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.lp-unit {
+  color: #888;
+  font-size: 12px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+/* ===== Select ===== */
+.lp-select-wrap {
+  position: relative;
+  height: 36px;
+}
+
+.lp-select-wrap select {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  padding: 0 28px 0 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111;
+  appearance: none;
+  outline: none;
+  background: #fff;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.lp-select-chevron {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  pointer-events: none;
+}
+
+.lp-budget-pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+.lp-bpill {
+  padding: 0;
+  height: 32px;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.lp-bpill.active {
+  background: #EEF2FF;
+  border-color: #4F46E5;
+  color: #4F46E5;
+  font-weight: 600;
+}
+
+/* ===== Floor Buttons ===== */
+.lp-floor-btns {
+  display: flex;
+  height: 36px;
+  gap: 8px;
+}
+
+.lp-fl {
+  flex: 1;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.lp-fl.active {
+  background: #EEF2FF;
+  border-color: #4F46E5;
+  color: #4F46E5;
+  font-weight: 600;
+}
+
+/* ===== Number Stepper ===== */
+.lp-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 36px;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  padding: 0 6px;
+}
+
+.lp-step-btn {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.lp-step-btn:hover { background: #F5F5F5; }
+
+.lp-step-val {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ===== Style Cards ===== */
+.lp-styles-scroll {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.lp-styles-scroll::-webkit-scrollbar { height: 3px; }
+.lp-styles-scroll::-webkit-scrollbar-thumb { background: #ddd; border-radius: 3px; }
+
+.lp-style {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 68px;
+  padding: 6px;
+  border: 1px solid #EAEAEA;
+  border-radius: 8px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.lp-style img {
+  width: 54px;
+  height: 54px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.lp-style span {
+  font-size: 10px;
+  color: #555;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.lp-style.active {
+  border-color: #EA580C;
+}
+
+.lp-style.active span {
+  color: #111;
+  font-weight: 600;
+}
+
+.lp-style-check {
+  position: absolute;
+  top: -3px;
+  right: -1px;
+  width: 16px;
+  height: 16px;
+  background: #EA580C;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  z-index: 2;
+}
+
+/* ===== Budget Pills ===== */
+.lp-budget-pills {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.lp-bpill {
+  padding: 5px 12px;
+  border-radius: 16px;
+  border: 1px solid #E5E7EB;
+  background: #fff;
+  color: #555;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.lp-bpill.active {
+  background: #FFF7ED;
+  color: #EA580C;
+  border-color: #FDBA74;
+  font-weight: 600;
+}
+
+/* Range */
+.lp-range-wrap { margin-top: 4px; }
+
+.lp-range {
+  width: 100%;
+  height: 4px;
+  background: #E5E7EB;
+  border-radius: 2px;
+  appearance: none;
+  outline: none;
+}
+
+.lp-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #EA580C;
+  cursor: pointer;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.lp-range-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 10px;
+  color: #999;
+}
+
+/* ===== Special Needs ===== */
+.lp-needs-grid {
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+.lp-need {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+  height: 68px;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.15s;
+  padding: 0 2px;
+}
+
+.lp-need span {
+  font-size: 9px;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.lp-need.active {
+  background: #EEF2FF;
+  border-color: #A5B4FC;
+  color: #4F46E5;
+}
+
+/* ===== CTA Button ===== */
+.lp-cta-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: #0F172A;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.lp-cta-btn:hover { background: #1E293B; }
+
+.lp-cta-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lp-cta-arrow {
+  position: absolute;
+  right: 16px;
+}

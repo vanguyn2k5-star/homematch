@@ -1,0 +1,108 @@
+.mj-stepper-card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  padding: 20px 24px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.mj-st-track {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.mj-st-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+
+.mj-st-icon-wrap {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+}
+
+.icon-completed {
+  color: #10B981;
+}
+
+.icon-active {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #3B82F6;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 0 0 4px #DBEAFE;
+}
+
+.icon-pending {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #F1F5F9;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mj-st-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  max-width: 60px;
+  line-height: 1.3;
+}
+
+.mj-st-step.completed .mj-st-label {
+  color: #10B981;
+}
+
+.mj-st-step.active .mj-st-label {
+  color: #3B82F6;
+}
+
+.mj-st-step.pending .mj-st-label {
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+.mj-st-line {
+  flex: 2;
+  height: 2px;
+  background: #E2E8F0;
+  margin-top: 15px;
+  z-index: 1;
+}
+
+.mj-st-line.active {
+  background: #BFDBFE;
+}
+
+@media (max-width: 1000px) {
+  .mj-st-track {
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+  .mj-st-step {
+    min-width: 80px;
+  }
+  .mj-st-line {
+    min-width: 40px;
+  }
+}

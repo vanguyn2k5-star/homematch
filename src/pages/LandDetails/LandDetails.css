@@ -1,0 +1,127 @@
+.ld-page {
+  background-color: #FFFFFF;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.ld-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Breadcrumb */
+.ld-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 0;
+  font-size: 14px;
+  color: #64748B;
+}
+
+.ld-breadcrumb a {
+  color: #64748B;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.ld-breadcrumb a:hover {
+  color: #3B82F6;
+}
+
+.ld-current {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+/* Layout */
+.ld-main-layout {
+  display: flex;
+  gap: 40px;
+}
+
+.ld-main-content {
+  flex: 0 0 65%;
+  max-width: 65%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.ld-sidebar {
+  flex: 0 0 calc(35% - 40px);
+  max-width: calc(35% - 40px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Common block styles for LandDetails */
+.ld-block {
+  background: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  padding: 24px;
+}
+
+.ld-block-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ld-link-action {
+  font-size: 14px;
+  font-weight: 600;
+  color: #3B82F6;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ld-link-action:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .ld-container {
+    padding: 0 24px;
+  }
+  
+  .ld-main-layout {
+    flex-direction: column;
+  }
+
+  .ld-main-content, .ld-sidebar {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .ld-container {
+    padding: 0 12px;
+  }
+  .ld-breadcrumb {
+    padding: 14px 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ld-main-layout {
+    gap: 20px;
+  }
+  .ld-main-content {
+    gap: 20px;
+  }
+  .ld-block {
+    padding: 16px;
+  }
+}

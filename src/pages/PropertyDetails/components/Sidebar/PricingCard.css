@@ -1,0 +1,127 @@
+.pd-pricing-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pd-pricing-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pd-pricing-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0F172A;
+}
+
+.pd-pricing-value-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pd-pricing-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #F97316; /* Orange */
+}
+
+.pd-pricing-breakdown {
+  display: flex;
+  gap: 12px;
+}
+
+.pd-pricing-box {
+  flex: 1;
+  background-color: #F8FAFC;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pd-pricing-box.full-width {
+  flex: none;
+  width: 100%;
+}
+
+.pd-pricing-box-label {
+  font-size: 12px;
+  color: #64748B;
+}
+
+.pd-pricing-box-val {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.pd-btn-primary {
+  width: 100%;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.pd-btn-primary:hover {
+  background-color: #1E293B;
+}
+
+.pd-pricing-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.pd-btn-secondary {
+  flex: 1;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  color: #475569;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pd-btn-secondary:hover {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
+@media (max-width: 640px) {
+  .pd-pricing-value {
+    font-size: 24px;
+  }
+  .pd-pricing-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .pd-btn-secondary,
+  .pd-btn-primary {
+    width: 100%;
+    min-height: 44px;
+  }
+  .pd-pricing-breakdown {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

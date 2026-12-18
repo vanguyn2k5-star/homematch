@@ -1,0 +1,54 @@
+.pd-consult-desc {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0 0 16px 0;
+  line-height: 1.4;
+}
+
+.pd-consult-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pd-btn-orange {
+  width: 100%;
+  background-color: #F97316;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.pd-btn-orange:hover {
+  background-color: #EA580C;
+}
+
+.pd-btn-outline {
+  width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  color: #0F172A;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pd-btn-outline:hover {
+  background-color: #F8FAFC;
+}

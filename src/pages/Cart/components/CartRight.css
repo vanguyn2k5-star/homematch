@@ -1,0 +1,102 @@
+.c-right { width: 360px; background: #F8FAFC; border-left: 1px solid #F1F5F9; padding: 28px 24px; display: flex; flex-direction: column; gap: 20px; overflow-y: auto; flex-shrink: 0; }
+
+/* ===== Widgets ===== */
+.c-right-widget { display: flex; flex-direction: column; gap: 16px; background: #fff; border: 1px solid #F1F5F9; border-radius: 16px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.02); }
+.c-widget-title { font-size: 16px; font-weight: 800; color: #1E293B; margin: 0; padding-bottom: 16px; border-bottom: 1px solid #F1F5F9; letter-spacing: -0.2px; display: flex; align-items: center; gap: 8px; }
+
+/* ===== Summary Widget ===== */
+.c-summary-widget { gap: 0; }
+.c-summary-widget .c-widget-title { margin-bottom: 20px; }
+.c-summary-rows { display: flex; flex-direction: column; gap: 14px; margin-bottom: 20px; }
+.c-summary-row { display: flex; justify-content: space-between; align-items: center; }
+.c-sum-label { font-size: 14px; color: #64748B; font-weight: 500; }
+.flex-label { display: flex; align-items: center; gap: 6px; }
+.c-sum-val { font-size: 14px; font-weight: 700; color: #1E293B; }
+.c-sum-val.discount { color: #10B981; }
+.c-sum-val.free { color: #10B981; font-weight: 600; font-style: italic; }
+
+/* Coupon */
+.c-coupon-box { display: flex; gap: 8px; margin-bottom: 20px; }
+.c-coupon-box input { flex: 1; padding: 10px 14px; border: 1px solid #E2E8F0; border-radius: 10px; font-size: 14px; outline: none; color: #334155; background: #fff; transition: border-color 0.2s; min-width: 0; }
+.c-coupon-box input::placeholder { color: #94A3B8; }
+.c-coupon-box input:focus { border-color: #3B82F6; box-shadow: 0 0 0 3px rgba(59,130,246,0.08); }
+.c-coupon-box button { flex-shrink: 0; background: #F8FAFC; border: 1px solid #E2E8F0; padding: 0 16px; border-radius: 10px; font-size: 14px; font-weight: 600; color: #334155; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+.c-coupon-box button:hover { background: #1E293B; color: #fff; border-color: #1E293B; }
+
+.c-platform-row { margin-bottom: 16px; }
+.c-summary-divider { height: 1px; background: linear-gradient(90deg, transparent, #E2E8F0 20%, #E2E8F0 80%, transparent); margin-bottom: 16px; }
+
+/* Total */
+.c-summary-total { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; gap: 10px; }
+.c-total-label { font-size: 16px; font-weight: 800; color: #1E293B; flex-shrink: 0; }
+.c-total-val { font-size: 22px; font-weight: 800; color: #3B82F6; letter-spacing: -0.5px; white-space: nowrap; }
+
+/* Secure Alert */
+.c-secure-alert { display: flex; align-items: flex-start; gap: 14px; background: linear-gradient(135deg, #F0FDF4 0%, #ECFDF5 100%); padding: 16px; border-radius: 12px; border: 1px solid #BBF7D0; }
+.c-secure-icon-wrap { width: 40px; height: 40px; border-radius: 12px; background: #10B981; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: #fff; box-shadow: 0 4px 8px rgba(16, 185, 129, 0.25); }
+.c-secure-text { display: flex; flex-direction: column; gap: 4px; }
+.c-secure-text strong { font-size: 13px; font-weight: 700; color: #065F46; }
+.c-secure-text span { font-size: 12px; color: #047857; line-height: 1.5; }
+
+/* ===== Payment Logos ===== */
+.c-payment-logos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.pay-logo { display: flex; align-items: center; justify-content: center; gap: 4px; border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 8px; background: #FAFBFC; transition: all 0.2s; height: 44px; cursor: default; }
+.pay-logo:hover { border-color: #CBD5E1; box-shadow: 0 2px 8px rgba(0,0,0,0.06); background: #fff; transform: translateY(-1px); }
+.pay-logo img { height: 22px; width: auto; max-width: 100%; object-fit: contain; }
+
+/* Visa Fallback */
+.pay-fallback { font-weight: 800; }
+.visa-fb { font-size: 16px; color: #1A1F71; font-style: italic; letter-spacing: 1px; }
+
+/* Mastercard Fallback */
+.mc-fb { display: flex; position: relative; width: 30px; height: 20px; }
+.mc-circle { width: 20px; height: 20px; border-radius: 50%; position: absolute; top: 0; }
+.mc-red { background: #EB001B; left: 0; }
+.mc-yellow { background: #F79E1B; left: 10px; mix-blend-mode: multiply; }
+
+/* JCB */
+.pay-jcb-logo { gap: 2px; }
+.jcb-j, .jcb-c, .jcb-b { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 22px; border-radius: 3px; font-size: 10px; font-weight: 900; color: #fff; }
+.jcb-j { background: linear-gradient(135deg, #0B7BC1, #0566a0); }
+.jcb-c { background: linear-gradient(135deg, #E1152A, #c71020); }
+.jcb-b { background: linear-gradient(135deg, #5BAA22, #4e921d); }
+
+/* Napas */
+.pay-napas-logo { gap: 2px; flex-direction: row; }
+.napas-n { font-size: 14px; font-weight: 800; color: #D32F2F; letter-spacing: -0.5px; }
+.napas-365 { font-size: 8px; font-weight: 800; color: #1565C0; align-self: flex-start; margin-top: 4px; }
+
+/* MoMo */
+.pay-momo-logo { flex-direction: column; gap: 2px; }
+.momo-icon { display: flex; gap: 4px; }
+.momo-ring { width: 14px; height: 14px; border-radius: 50%; background: transparent; border: 3px solid #A50064; position: relative; }
+.momo-ring::after { content: ''; position: absolute; width: 4px; height: 4px; border-radius: 50%; background: #A50064; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+.momo-label { font-size: 8px; font-weight: 800; color: #A50064; letter-spacing: 0.5px; }
+
+/* ZaloPay */
+.pay-zalo-logo { flex-direction: column; gap: 2px; }
+.zalo-icon { width: 20px; height: 20px; border-radius: 50%; background: linear-gradient(135deg, #008FE5, #0070c0); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 900; color: #fff; box-shadow: 0 2px 4px rgba(0,143,229,0.3); }
+.zalo-label { font-size: 7px; font-weight: 700; color: #008FE5; letter-spacing: 0.5px; }
+
+/* Apple Pay */
+.pay-applepay-logo { gap: 4px; }
+.apple-svg { width: 16px; height: 16px; fill: #000; }
+.applepay-label { font-size: 13px; font-weight: 600; color: #000; letter-spacing: -0.5px; }
+
+/* Google Pay */
+.pay-gpay-logo { gap: 3px; }
+.gpay-svg { width: 16px; height: 16px; }
+.gpay-label { font-size: 13px; font-weight: 600; color: #5F6368; letter-spacing: -0.5px; }
+
+/* ===== Commitment ===== */
+.commit-sparkle { color: #F59E0B; }
+.c-commit-widget { background: linear-gradient(135deg, #FFFBEB 0%, #FFF 40%); border-color: #FEF3C7; }
+.c-commitment-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.c-commitment-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 13px; color: #475569; line-height: 1.5; font-weight: 500; }
+.c-check-wrap { width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(135deg, #10B981, #059669); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: #fff; box-shadow: 0 2px 4px rgba(16, 185, 129, 0.25); }
+
+/* ===== Scrollbar ===== */
+.c-right::-webkit-scrollbar { width: 4px; }
+.c-right::-webkit-scrollbar-track { background: transparent; }
+.c-right::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 4px; }
+.c-right::-webkit-scrollbar-thumb:hover { background: #CBD5E1; }

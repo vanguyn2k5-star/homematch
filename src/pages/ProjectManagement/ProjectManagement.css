@@ -1,0 +1,13 @@
+.pmt-page {
+  min-height: 100vh;
+  background-color: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+}
+
+.pmt-body {
+  display: flex;
+  max-width: 1920px;
+  width: 100%;
+  margin: 0 auto;
+}

@@ -1,0 +1,63 @@
+.cm-rating-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.cm-crating-text {
+  font-size: 13px;
+  color: #475569;
+  margin: 0 0 16px 0;
+}
+
+.cm-crating-stars {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.star-icon {
+  color: #CBD5E1;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.star-icon:hover {
+  color: #F59E0B;
+  fill: #F59E0B;
+}
+
+.cm-crating-textarea {
+  width: 100%;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 13px;
+  color: #0F172A;
+  resize: none;
+  margin-bottom: 24px;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.cm-crating-textarea:focus {
+  outline: none;
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.cm-crating-btn {
+  background: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: auto;
+}
+
+.cm-crating-btn:hover {
+  background: #1D4ED8;
+}

@@ -1,0 +1,41 @@
+.cm-tools-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cm-tool-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.cm-tool-icon-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #EFF6FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.cm-tool-icon-wrap .text-blue {
+  color: #3B82F6;
+}
+
+.cm-tool-item:hover .cm-tool-icon-wrap {
+  background: #DBEAFE;
+}
+
+.cm-tool-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.cm-tool-item:hover .cm-tool-label {
+  color: #0F172A;
+}

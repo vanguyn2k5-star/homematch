@@ -1,0 +1,851 @@
+.odm-container {
+  flex: 1;
+  min-width: 0;
+  padding: 32px;
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Breadcrumbs */
+.odm-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.odm-breadcrumbs a {
+  color: #64748b;
+  text-decoration: none;
+}
+
+.odm-breadcrumbs a:hover {
+  color: #0f172a;
+}
+
+.odm-breadcrumbs span {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Header */
+.odm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.odm-header h1 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.odm-header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.odm-btn-outline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.odm-btn-outline:hover {
+  background: #f8fafc;
+}
+
+/* Block Base */
+.odm-block {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.odm-block:hover {
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.05),
+    0 4px 6px -4px rgba(0, 0, 0, 0.02);
+  transform: translateY(-2px);
+  border-color: #cbd5e1;
+}
+
+.odm-block-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.odm-block-title .light {
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.odm-block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.odm-block-header .odm-block-title {
+  margin: 0;
+}
+.odm-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3b82f6;
+  text-decoration: none;
+}
+.odm-link:hover {
+  text-decoration: underline;
+}
+
+/* Thông tin đơn hàng */
+.odm-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px dashed #e2e8f0;
+  margin-bottom: 24px;
+}
+
+.odm-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.odm-ii-label {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.odm-ii-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.odm-ii-value.flex-align {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon-copy {
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.odm-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.badge-green {
+  background: #ecfdf5;
+  color: #10b981;
+}
+
+.odm-info-total {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.odm-total-val {
+  font-size: 20px;
+  font-weight: 800;
+  color: #10b981;
+}
+
+.odm-total-sub {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/* Sản phẩm / Dịch vụ đã mua */
+.odm-product-card {
+  display: flex;
+  gap: 32px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.odm-product-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+.odm-pc-img {
+  width: 220px;
+  height: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.odm-pc-img:hover {
+  transform: scale(1.03);
+}
+.odm-pc-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.odm-pc-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.odm-pc-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 16px;
+  line-height: 1.4;
+}
+
+.odm-pc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.odm-pc-tag {
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+.odm-pc-tag strong {
+  font-weight: 700;
+  color: #1e3a8a;
+}
+.odm-pc-tag.blue {
+  color: #3b82f6;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+}
+.odm-pc-tag.gray {
+  color: #475569;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.odm-pc-split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 24px;
+}
+
+.odm-pc-left {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.odm-pca-label,
+.odm-pci-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.odm-pca-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.odm-pca-info img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.odm-pca-text {
+  display: flex;
+  flex-direction: column;
+}
+.odm-pca-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+.odm-pca-rating {
+  font-size: 12px;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.odm-pca-rating .light {
+  color: #64748b;
+}
+
+.odm-pc-includes ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.odm-pc-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #334155;
+  line-height: 1.5;
+}
+.odm-pc-includes li svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.odm-pc-right {
+  flex: 0 0 280px;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-self: flex-start;
+  border: 1px solid #e2e8f0;
+}
+
+.odm-pcr-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.odm-pcr-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.odm-pcr-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  text-align: right;
+}
+.odm-pcr-value.bold {
+  font-size: 22px;
+  font-weight: 800;
+  color: #10b981;
+}
+.odm-pcr-item.border-top {
+  border-top: 1px dashed #cbd5e1;
+  padding-top: 20px;
+  margin-top: 8px;
+}
+
+/* Tiến độ dự án */
+.odm-progress-steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.odm-ps-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 120px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.odm-ps-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #e2e8f0;
+}
+
+.odm-ps-text {
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+}
+.odm-ps-date {
+  font-size: 11px;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+.odm-ps-line {
+  flex: 1;
+  height: 2px;
+  border-bottom: 2px dashed #e2e8f0;
+  margin: 0 8px;
+  margin-top: -45px;
+  z-index: 1;
+}
+
+.odm-ps-step.completed .odm-ps-icon {
+  background: #10b981;
+  border-color: #10b981;
+  color: #ffffff;
+}
+.odm-ps-step.completed .odm-ps-text {
+  color: #10b981;
+}
+
+.odm-ps-step.active .odm-ps-icon {
+  background: #ea580c;
+  border-color: #ea580c;
+  color: #ffffff;
+}
+.odm-ps-step.active .odm-ps-text {
+  color: #ea580c;
+}
+
+.odm-ps-line.completed {
+  border-bottom-color: #10b981;
+  border-style: solid;
+}
+.odm-ps-line.active {
+  border-bottom-color: #ea580c;
+}
+
+.odm-progress-overall {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.odm-po-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.odm-po-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+}
+.odm-po-percent {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+}
+.odm-po-bar-bg {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+.odm-po-bar-fill {
+  height: 100%;
+  background: #ea580c;
+  border-radius: 4px;
+}
+.odm-po-eta {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Tài liệu đơn hàng */
+.odm-docs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.odm-doc-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+.odm-doc-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: transparent;
+  transition: all 0.4s ease;
+}
+.odm-doc-card:hover {
+  border-color: transparent;
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.05),
+    0 8px 10px -6px rgba(0, 0, 0, 0.02);
+  transform: translateY(-6px);
+}
+.odm-doc-card:hover::before {
+  background: linear-gradient(90deg, #c09a6e, #f59e0b);
+}
+
+.odm-doc-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.odm-doc-card:hover .odm-doc-icon {
+  transform: scale(1.1) translateY(-4px);
+}
+.odm-doc-icon.red {
+  background: #fef2f2;
+  color: #ef4444;
+}
+.odm-doc-icon.blue {
+  background: #eff6ff;
+  color: #3b82f6;
+}
+.odm-doc-icon.orange {
+  background: #fffbeb;
+  color: #f59e0b;
+}
+.odm-doc-icon.gray {
+  background: #f8fafc;
+  color: #64748b;
+}
+
+.odm-doc-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.5;
+  height: 42px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 6px;
+  transition: color 0.3s ease;
+}
+.odm-doc-card:hover .odm-doc-name {
+  color: #c09a6e;
+}
+
+.odm-doc-size {
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+.odm-doc-btn {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 12px;
+  border: none;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.odm-doc-card:hover .odm-doc-btn {
+  background: #1e293b;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+/* Trao đổi */
+.odm-chat-box {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border: 1px solid #e2e8f0;
+}
+
+.odm-chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+.odm-chat-messages::-webkit-scrollbar {
+  width: 6px;
+}
+.odm-chat-messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+.odm-chat-messages::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+.odm-chat-messages::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.odm-chat-msg {
+  display: flex;
+  gap: 12px;
+  max-width: 85%;
+}
+.odm-chat-msg.right {
+  align-self: flex-end;
+}
+
+.odm-chat-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.odm-chat-bubble-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.odm-chat-msg.right .odm-chat-bubble-wrap {
+  align-items: flex-end;
+}
+
+.odm-chat-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.odm-chat-bubble {
+  background: #ffffff;
+  padding: 14px 18px;
+  border-radius: 4px 20px 20px 20px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.6;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+.odm-chat-msg.right .odm-chat-bubble {
+  background: #eff6ff;
+  border-color: #dbeafe;
+  border-radius: 20px 4px 20px 20px;
+  color: #1e3a8a;
+}
+
+.odm-chat-time {
+  font-size: 11px;
+  font-weight: 600;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.odm-chat-input-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 50px;
+  padding: 8px 8px 8px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.3s;
+}
+.odm-chat-input-area:focus-within {
+  border-color: #cbd5e1;
+}
+
+.odm-chat-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  color: #0f172a;
+}
+.odm-chat-input::placeholder {
+  color: #94a3b8;
+}
+
+.odm-chat-attach,
+.odm-chat-send {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.odm-chat-attach {
+  background: transparent;
+  color: #64748b;
+}
+.odm-chat-attach:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.odm-chat-send {
+  background: #1e1b4b;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(30, 27, 75, 0.3);
+}
+.odm-chat-send:hover {
+  background: #312e81;
+  transform: scale(1.05);
+}
+
+/* Đánh giá */
+.odm-review-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  padding: 16px 24px;
+  border-radius: 12px;
+}
+.odm-review-text {
+  font-size: 14px;
+  color: #475569;
+}
+.odm-review-stars {
+  display: flex;
+  gap: 8px;
+}
+.odm-btn-disabled {
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  background: #f1f5f9;
+  color: #94a3b8;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1024px) {
+  .odm-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .odm-pc-split {
+    flex-direction: column;
+  }
+  .odm-docs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .odm-container {
+    padding: 16px;
+    border-right: none;
+  }
+  .odm-info-grid {
+    grid-template-columns: 1fr;
+  }
+  .odm-pc-img {
+    width: 100%;
+    height: 200px;
+  }
+  .odm-product-card {
+    flex-direction: column;
+  }
+  .odm-progress-steps {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .odm-ps-step {
+    width: auto;
+    flex-direction: row;
+    text-align: left;
+  }
+  .odm-ps-line {
+    display: none;
+  }
+  .odm-docs-grid {
+    grid-template-columns: 1fr;
+  }
+  .odm-review-box {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+  .odm-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

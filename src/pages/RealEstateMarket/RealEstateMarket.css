@@ -1,0 +1,58 @@
+.real-estate-market-page {
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+.real-estate-market-page .container {
+  max-width: 1536px;
+}
+
+.market-layout {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 32px 0 0;
+}
+
+.market-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  flex: 1;
+}
+
+.market-sidebar-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 380px;
+  flex-shrink: 0;
+}
+
+.market-overview-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 992px) {
+  .market-layout {
+    flex-direction: column;
+  }
+  .market-sidebar-col {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .market-overview-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .market-overview-stats {
+    grid-template-columns: 1fr;
+  }
+}

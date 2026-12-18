@@ -1,0 +1,70 @@
+.pm-ai {
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  border-radius: 12px;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pm-ai-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #FFEDD5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pm-ai-content {
+  flex: 1;
+}
+
+.pm-ai-content h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 4px 0;
+}
+
+.pm-ai-content p {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+}
+
+.pm-ai-btn {
+  background: #F97316;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.pm-ai-btn:hover {
+  background: #EA580C;
+}
+
+@media (max-width: 768px) {
+  .pm-ai {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+  }
+
+  .pm-ai-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,268 @@
+.architects-widgets {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.widget-card {
+  background: #fff;
+  border: 1px solid #F1F5F9;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.widget-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 8px 0;
+}
+
+.widget-desc {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0 0 16px 0;
+}
+
+/* Lead Gen Widget */
+.lead-gen-widget {
+  background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.lead-gen-image {
+  width: 100%;
+  margin-bottom: 24px;
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.lead-gen-image img {
+  width: 100%;
+  height: auto;
+  max-height: 160px;
+  object-fit: contain;
+}
+
+.lead-gen-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-control {
+  width: 100%;
+  appearance: none;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 12px 36px 12px 16px;
+  font-size: 14px;
+  color: #475569;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.form-control:focus {
+  border-color: #94A3B8;
+}
+
+.btn-submit-lead {
+  background: linear-gradient(180deg, #D49B55 0%, #B87C33 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+  margin-top: 12px;
+  box-shadow: 0 4px 12px rgba(184, 124, 51, 0.2);
+}
+
+.btn-submit-lead:hover {
+  opacity: 0.9;
+}
+
+.btn-subtext {
+  font-size: 11px;
+  font-weight: 400;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+/* Process Widget */
+.process-widget {
+  background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.architect-process-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.architect-step-item {
+  display: flex;
+  gap: 16px;
+  position: relative;
+  align-items: center;
+}
+
+.architect-step-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 48px;
+  bottom: -16px;
+  width: 1px;
+  background-color: #E2E8F0;
+}
+
+.architect-step-number {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #F1F5F9;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E293B;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.architect-step-content {
+  padding-top: 0;
+}
+
+.architect-step-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 2px 0;
+}
+
+.architect-step-text {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Dark CTA Widget */
+.dark-cta-widget {
+  position: relative;
+  background-color: #121826;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 32px 24px;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.dark-cta-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+  background-size: cover;
+  background-position: center right;
+  opacity: 0.15;
+  mix-blend-mode: luminosity;
+  z-index: 0;
+}
+
+.dark-cta-content {
+  position: relative;
+  z-index: 1;
+}
+
+.dark-cta-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.4;
+  margin: 0 0 20px 0;
+}
+
+.dark-cta-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dark-cta-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #E2E8F0;
+  line-height: 1.4;
+}
+
+.btn-register-pro {
+  background: linear-gradient(180deg, #D49B55 0%, #B87C33 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  width: max-content;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(184, 124, 51, 0.2);
+}
+
+.btn-register-pro:hover {
+  opacity: 0.9;
+}
+
+.link-learn-more {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  color: #CBD5E1;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.link-learn-more:hover {
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .btn-register-pro {
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,29 @@
+.p-body {
+  height: calc(100vh - 65px);
+  overflow: hidden;
+  background: #F8FAFC;
+}
+
+.p-body > * {
+  height: 100%;
+}
+
+/* Fix sticky offset causing a gap when inside an overflow:hidden container */
+.p-body .db-sidebar {
+  top: 0;
+}
+
+/* ============================================================
+   PROFILE RESPONSIVE & MOBILE-FIRST STANDARDS
+   ============================================================ */
+
+@media (max-width: 992px) {
+  .p-body {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .p-body > * {
+    height: auto !important;
+  }
+}

@@ -1,0 +1,106 @@
+.pm-page {
+  background-color: #FFFFFF;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.pm-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ============================================
+   MAP SECTION - 3 Column Layout
+   ============================================ */
+.pm-map-section {
+  display: flex;
+  height: 680px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 48px;
+}
+
+/* ============================================
+   LOWER SECTION - 2 Column Layout
+   ============================================ */
+.pm-lower-section {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.pm-lower-main {
+  flex: 0 0 68%;
+  max-width: 68%;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.pm-lower-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1280px) {
+  .pm-container {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .pm-map-section {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .pm-lower-section {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .pm-lower-main {
+    flex: 0 0 100%;
+    max-width: 100%;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pm-container {
+    padding: 0 12px;
+  }
+
+  .pm-page {
+    padding-bottom: 32px;
+  }
+
+  .pm-map-section {
+    border-radius: 12px;
+    margin-bottom: 24px;
+  }
+
+  .leaflet-container {
+    min-height: 340px !important;
+    height: 50vh !important;
+  }
+
+  /* Map popups on mobile */
+  .leaflet-popup-content-wrapper {
+    max-width: 260px !important;
+    border-radius: 12px !important;
+  }
+
+  .leaflet-popup-content {
+    margin: 10px 12px !important;
+    font-size: 13px !important;
+  }
+}

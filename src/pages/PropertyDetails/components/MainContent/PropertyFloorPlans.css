@@ -1,0 +1,76 @@
+.pd-floorplans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pd-fp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pd-fp-img-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #F8FAFC;
+}
+
+.pd-fp-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.pd-fp-zoom-btn {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748B;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+}
+
+.pd-fp-zoom-btn:hover {
+  background: #F8FAFC;
+  color: #0F172A;
+}
+
+.pd-fp-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pd-fp-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+}
+
+.pd-fp-desc {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .pd-floorplans-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,61 @@
+.af-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
+  margin-top: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.af-content h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 8px;
+}
+.af-content p {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0;
+}
+
+.af-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.af-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  background: #FFFFFF;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.af-btn.positive:hover {
+  background: #F0FDF4;
+  border-color: #BBF7D0;
+  color: #16A34A;
+}
+.af-btn.negative:hover {
+  background: #FEF2F2;
+  border-color: #FECACA;
+  color: #DC2626;
+}
+
+@media (max-width: 640px) {
+  .af-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

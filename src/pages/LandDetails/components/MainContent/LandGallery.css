@@ -1,0 +1,156 @@
+.ld-gallery-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  height: 480px;
+}
+
+.ld-gallery-main {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ld-gallery-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ld-gallery-side-img {
+  position: relative;
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ld-gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.ld-gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* Badges and Buttons */
+.ld-badge-match {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background-color: #10B981;
+  color: #FFFFFF;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ld-btn-favorite {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: #64748B;
+  transition: color 0.2s;
+}
+
+.ld-btn-favorite:hover {
+  color: #EF4444;
+}
+
+/* Dimension Overlay */
+.ld-dimension-overlay {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, 0);
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.ld-dimension-line {
+  width: 100%;
+  height: 40px;
+}
+
+.ld-dimension-text {
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  margin-top: -10px;
+}
+
+.ld-gallery-actions {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+.ld-gallery-action-btn {
+  background: #FFFFFF;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0F172A;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ld-gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.ld-gallery-overlay:hover {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+@media (max-width: 768px) {
+  .ld-gallery-container {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  
+  .ld-gallery-main {
+    height: 300px;
+  }
+
+  .ld-gallery-side {
+    display: none;
+  }
+}

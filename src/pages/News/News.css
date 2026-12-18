@@ -1,0 +1,33 @@
+.news-page {
+  background-color: #F8FAFC; /* Light gray background */
+  min-height: 100vh;
+  padding-bottom: 0;
+}
+
+.news-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px; /* main content takes remaining space, sidebar is fixed width */
+  gap: 32px;
+  margin-top: 40px;
+  align-items: start;
+}
+
+.news-main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px; /* space between featured and latest articles */
+  min-width: 0; /* fix CSS Grid 1fr overflow issue */
+}
+
+@media (max-width: 1200px) {
+  .news-layout {
+    grid-template-columns: 1fr 300px;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  .news-layout {
+    grid-template-columns: 1fr;
+  }
+}

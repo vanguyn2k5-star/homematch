@@ -1,0 +1,301 @@
+.nd-widget {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.nd-widget-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 20px;
+}
+
+/* Author Widget */
+.nd-author-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.nd-author-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.nd-author-info h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.nd-author-info .badge {
+  color: #F59E0B;
+}
+.nd-author-info p {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+}
+.nd-author-bio {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+.nd-author-stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #F1F5F9;
+  border-bottom: 1px solid #F1F5F9;
+  padding: 16px 0;
+  margin-bottom: 20px;
+}
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+.stat-item:not(:last-child) {
+  border-right: 1px solid #F1F5F9;
+}
+.stat-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1E293B;
+  margin-bottom: 4px;
+}
+.stat-label {
+  font-size: 12px;
+  color: #64748B;
+}
+
+.nd-widget-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.nd-widget-btn:hover {
+  background: #F8FAFC;
+  color: #111827;
+}
+
+/* Sticky TOC */
+.nd-sticky-toc {
+  position: sticky;
+  top: 100px;
+}
+.nd-toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.nd-toc-list a {
+  color: #475569;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.5;
+  transition: color 0.2s;
+}
+.nd-toc-list a:hover {
+  color: #D97706;
+}
+.nd-toc-list a.toc-sub {
+  padding-left: 16px;
+  color: #64748B;
+  font-size: 13px;
+}
+
+/* Related Articles */
+.nd-related-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.nd-related-item {
+  display: flex;
+  gap: 12px;
+  text-decoration: none;
+  align-items: center;
+}
+.nd-related-img {
+  width: 72px;
+  height: 54px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.nd-related-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.nd-related-info h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1E293B;
+  margin: 0;
+  line-height: 1.4;
+  transition: color 0.2s;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.nd-related-item:hover .nd-related-info h4 {
+  color: #D97706;
+}
+.nd-related-info span {
+  font-size: 12px;
+  color: #94A3B8;
+}
+
+/* Popular Topics */
+.nd-topics-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.nd-topic-tag {
+  font-size: 12px;
+  color: #475569;
+  background: #F1F5F9;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.nd-topic-tag:hover {
+  background: #E2E8F0;
+  color: #1E293B;
+}
+
+/* Newsletter */
+.nd-newsletter {
+  background: #F8FAFC;
+}
+.nd-newsletter-desc {
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+.nd-newsletter-form {
+  display: flex;
+  gap: 8px;
+}
+.nd-newsletter-input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.nd-newsletter-input:focus {
+  border-color: #D97706;
+}
+.nd-newsletter-btn {
+  background: #D97706;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.nd-newsletter-btn:hover {
+  background: #B45309;
+}
+
+/* Find Architect Banner */
+.nd-find-banner {
+  background: #F4F6F8;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.nd-find-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #371C87;
+  margin: 0 0 16px;
+  line-height: 1.4;
+  position: relative;
+  z-index: 2;
+}
+.nd-find-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.nd-find-list li {
+  font-size: 12px;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nd-find-list li::before {
+  content: '•';
+  color: #D97706;
+}
+.nd-find-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #D97706;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  position: relative;
+  z-index: 2;
+}
+.nd-find-btn:hover {
+  background: #B45309;
+}
+.nd-find-img {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 140px;
+  opacity: 0.8;
+  z-index: 1;
+  border-radius: 12px;
+}

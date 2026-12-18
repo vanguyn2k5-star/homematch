@@ -1,0 +1,99 @@
+.dc-sb-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 20px;
+}
+
+.dc-ap-profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.dc-ap-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #F1F5F9;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.dc-ap-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dc-ap-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dc-ap-info h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1E293B;
+}
+
+.dc-ap-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 2px;
+}
+
+.dc-ap-stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.dc-ap-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 2px;
+}
+
+.dc-ap-rating span:last-child {
+  font-size: 12px;
+  color: #64748B;
+  margin-left: 4px;
+}
+
+.dc-ap-desc {
+  margin: 0;
+  font-size: 12.5px;
+  color: #64748B;
+}
+
+.dc-ap-desc.studio-name {
+  color: #475569;
+}
+
+.dc-ap-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  background: #fff;
+  color: #1E293B;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.dc-ap-btn:hover {
+  background: #F8FAFC;
+  border-color: #CBD5E1;
+}

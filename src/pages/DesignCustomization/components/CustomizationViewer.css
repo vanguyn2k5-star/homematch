@@ -1,0 +1,185 @@
+.cv-card {
+  background: #fff;
+  border: 1px solid #EAEAEA;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* Header */
+.cv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.cv-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.cv-toggle {
+  display: flex;
+  background: #F1F5F9;
+  border-radius: 20px;
+  padding: 3px;
+}
+
+.cv-toggle-btn {
+  border: none;
+  background: transparent;
+  padding: 5px 18px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #94A3B8;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cv-toggle-btn.active {
+  background: #0F172A;
+  color: #fff;
+}
+
+/* Viewer */
+.cv-viewer {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #eee;
+}
+
+.cv-viewer-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Floating Left Toolbar */
+.cv-float-left {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cv-float-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 56px;
+  height: 54px;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 8px;
+  color: #555;
+  font-size: 9px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.cv-float-btn:hover {
+  background: #fff;
+  color: #111;
+}
+
+.cv-float-btn.active {
+  color: #EA580C;
+  border-color: #FDBA74;
+  background: #fff;
+}
+
+/* Floating Bottom-Right Toolbar */
+.cv-float-br {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  gap: 4px;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(6px);
+  padding: 6px 10px;
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.cv-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.cv-icon-btn:hover {
+  background: #F1F5F9;
+  color: #111;
+}
+
+/* Thumbnails */
+.cv-thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.cv-thumbs::-webkit-scrollbar {
+  height: 3px;
+}
+.cv-thumbs::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 3px;
+}
+
+.cv-thumb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.cv-thumb img {
+  width: 100px;
+  height: 64px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.cv-thumb span {
+  font-size: 10px;
+  color: #777;
+  font-weight: 500;
+}
+
+.cv-thumb.active img {
+  border-color: #EA580C;
+}
+
+.cv-thumb.active span {
+  color: #EA580C;
+  font-weight: 600;
+}

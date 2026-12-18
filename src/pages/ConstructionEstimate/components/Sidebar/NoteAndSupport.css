@@ -1,0 +1,132 @@
+.ce-ns-note-text {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Exact Support Block */
+.ce-ns-exact-support-block {
+  position: relative;
+  border-radius: 16px;
+  background: #FFFFFF;
+  border: 1px solid #FFEDD5;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+}
+
+.ce-ns-exact-glow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(255,237,213,0.8) 0%, rgba(255,255,255,0) 70%);
+  z-index: 0;
+  border-radius: 50%;
+  transform: translate(30%, -30%);
+}
+
+.ce-ns-exact-content {
+  position: relative;
+  z-index: 1;
+  padding: 24px;
+}
+
+.ce-ns-exact-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.ce-ns-exact-icon-wrapper {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid #FFEDD5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 8px rgba(255, 237, 213, 0.4);
+}
+
+.ce-ns-exact-icon-inner {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #F97316;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(249, 115, 22, 0.2);
+}
+
+.ce-ns-exact-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 4px;
+}
+
+.ce-ns-exact-info h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 6px;
+}
+
+.ce-ns-exact-info p {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.ce-ns-exact-btn-hotline {
+  width: 100%;
+  background: #FFF7ED;
+  border: 1px solid #FDBA74;
+  color: #EA580C;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 16px;
+}
+
+.ce-ns-exact-btn-hotline:hover {
+  background: #FFEDD5;
+}
+
+.ce-ns-exact-time {
+  text-align: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ce-ns-exact-time::before,
+.ce-ns-exact-time::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #F1F5F9;
+}
+
+.ce-ns-exact-time span {
+  font-size: 12px;
+  color: #94A3B8;
+  padding: 0 12px;
+  font-weight: 500;
+}

@@ -1,0 +1,170 @@
+.pd-similar-section {
+  padding-bottom: 40px;
+}
+
+.pd-similar-carousel-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.pd-similar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  width: 100%;
+}
+
+.pd-prop-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.pd-prop-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.pd-prop-img-wrap {
+  position: relative;
+  aspect-ratio: 4/3;
+}
+
+.pd-prop-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pd-prop-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #10B981;
+  color: #FFFFFF;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pd-prop-heart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748B;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pd-prop-heart:hover {
+  color: #EF4444;
+}
+
+.pd-prop-info {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pd-prop-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pd-prop-specs {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.pd-prop-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #F1F5F9;
+}
+
+.pd-prop-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #10B981; /* Green color in mockup */
+}
+
+.pd-prop-loc {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #64748B;
+}
+
+.pd-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0F172A;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+
+.pd-carousel-btn.left {
+  left: -20px;
+}
+
+.pd-carousel-btn.right {
+  right: -20px;
+}
+
+.pd-carousel-btn:hover {
+  background: #F8FAFC;
+}
+
+@media (max-width: 1200px) {
+  .pd-similar-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .pd-similar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .pd-similar-grid {
+    grid-template-columns: 1fr;
+  }
+  .pd-carousel-btn {
+    display: none;
+  }
+}

@@ -1,0 +1,239 @@
+/* ============================================
+   COMPARISON HEADER — PREMIUM REDESIGN
+   ============================================ */
+
+.ch-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  gap: 32px;
+}
+
+/* ---- Left: Breadcrumb + Title ---- */
+.ch-left {
+  flex: 1;
+}
+
+.ch-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #94A3B8;
+  margin-bottom: 16px;
+}
+
+.ch-bc-link {
+  color: #64748B;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.ch-bc-link:hover {
+  color: #3B82F6;
+}
+
+.ch-bc-current {
+  color: #0F172A;
+  font-weight: 600;
+}
+
+.ch-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 10px 0;
+  letter-spacing: -0.5px;
+}
+
+.ch-subtitle {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ---- Right: Premium Widget ---- */
+.ch-widget {
+  display: flex;
+  align-items: stretch;
+  background: linear-gradient(135deg, #FAFBFF 0%, #F0F4FF 100%);
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  overflow: hidden;
+  max-width: 420px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.ch-widget-visual {
+  width: 140px;
+  min-height: 160px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%);
+}
+
+.ch-widget-hero-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.08));
+}
+
+.ch-widget-content {
+  flex: 1;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Badge */
+.ch-widget-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: #EEF2FF;
+  color: #4F46E5;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.ch-widget-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+}
+
+.ch-widget-title strong {
+  color: #4F46E5;
+  font-weight: 800;
+}
+
+.ch-widget-desc {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.ch-widget-desc strong {
+  color: #0F172A;
+}
+
+/* Thumbnail strip */
+.ch-widget-thumbs {
+  display: flex;
+  align-items: center;
+  margin: 4px 0;
+}
+
+.ch-thumb {
+  width: 40px;
+  height: 32px;
+  border-radius: 6px;
+  border: 2px solid #fff;
+  overflow: hidden;
+  margin-left: -8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.ch-thumb:first-child {
+  margin-left: 0;
+}
+
+.ch-thumb:hover {
+  transform: scale(1.1);
+  z-index: 10 !important;
+}
+
+.ch-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ch-thumb-add {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94A3B8;
+  cursor: pointer;
+  border: 2px dashed #CBD5E1;
+  box-shadow: none;
+}
+
+.ch-thumb-add:hover {
+  color: #4F46E5;
+  border-color: #4F46E5;
+  background: #EEF2FF;
+}
+
+/* Actions */
+.ch-widget-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.ch-btn-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background: #0F172A;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ch-btn-add:hover {
+  background: #1E293B;
+}
+
+.ch-btn-share {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  background: #fff;
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ch-btn-share:hover {
+  border-color: #3B82F6;
+  color: #3B82F6;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .ch-wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .ch-widget {
+    max-width: 100%;
+    width: 100%;
+  }
+}

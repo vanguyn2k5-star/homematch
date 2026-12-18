@@ -1,0 +1,117 @@
+.design-info-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.info-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #F1F5F9;
+    color: #475569;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.info-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0 0 12px 0;
+    line-height: 1.2;
+}
+
+.info-rating-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 13px;
+}
+
+.rating-score {
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.rating-stars {
+    display: flex;
+    gap: 2px;
+}
+
+.rating-text {
+    color: #64748B;
+}
+
+.rating-divider {
+    color: #CBD5E1;
+}
+
+.views-text {
+    color: #64748B;
+}
+
+.info-desc {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.5;
+    margin: 0 0 24px 0;
+}
+
+.info-specs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.spec-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    color: #475569;
+}
+
+.spec-value {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0F172A;
+    margin-top: 4px;
+}
+
+.spec-label {
+    font-size: 12px;
+    color: #64748B;
+}
+
+.info-tags-section {
+    margin-bottom: 16px;
+}
+
+.info-tags-section h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0F172A;
+    margin: 0 0 8px 0;
+}
+
+.tags-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag-pill {
+    padding: 6px 12px;
+    background-color: #fff;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    font-size: 13px;
+    color: #475569;
+    font-weight: 500;
+}

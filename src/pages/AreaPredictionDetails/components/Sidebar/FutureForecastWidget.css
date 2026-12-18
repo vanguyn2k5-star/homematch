@@ -1,0 +1,60 @@
+.ffw-list-modern {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ffw-item-modern {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #F8FAFC;
+  border-radius: 12px;
+  border: 1px solid #F1F5F9;
+  transition: all 0.2s;
+}
+.ffw-item-modern:hover {
+  background: #FFFFFF;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+  border-color: #E2E8F0;
+  transform: translateX(4px);
+}
+
+.ffw-label-modern {
+  font-size: 13px;
+  color: #475569;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ffw-label-modern .icon {
+  color: #3B82F6;
+}
+
+.ffw-val-modern {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0F172A;
+}
+.ffw-val-modern.green {
+  color: #10B981;
+}
+
+.ffw-badge-modern {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #10B981, #059669);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+}
+.ffw-badge-modern.warning {
+  background: linear-gradient(135deg, #F59E0B, #D97706);
+  box-shadow: 0 4px 10px rgba(245, 158, 11, 0.3);
+}

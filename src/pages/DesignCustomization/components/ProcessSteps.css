@@ -1,0 +1,182 @@
+/* ============================================
+   DESIGN CUSTOMIZATION — PROCESS STEPPER (PREMIUM)
+   ============================================ */
+
+.dc-process-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 22px 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-bottom: 24px;
+}
+
+/* ---- Step ---- */
+.dc-ps-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.dc-ps-icon-wrap {
+  position: relative;
+}
+
+/* ---- Ring ---- */
+.dc-ps-ring {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.dc-ps-ring.completed {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+}
+
+.dc-ps-ring.active {
+  background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(249, 115, 22, 0.3);
+  animation: dcPsPulse 2s ease-in-out infinite;
+}
+
+.dc-ps-ring.pending {
+  background: #F1F5F9;
+  color: #94A3B8;
+  border: 2px dashed #CBD5E1;
+}
+
+@keyframes dcPsPulse {
+  0%, 100% { box-shadow: 0 4px 14px rgba(249, 115, 22, 0.3); }
+  50% { box-shadow: 0 4px 22px rgba(249, 115, 22, 0.5); }
+}
+
+/* ---- Check badge ---- */
+.dc-ps-check {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #10B981;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  z-index: 2;
+}
+
+/* ---- Text ---- */
+.dc-ps-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.dc-ps-text h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.dc-ps-text p {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0;
+}
+
+.dc-ps-step.completed .dc-ps-text h4 {
+  color: #059669;
+}
+
+.dc-ps-step.completed .dc-ps-text p {
+  color: #10B981;
+}
+
+.dc-ps-step.pending .dc-ps-text h4 {
+  color: #94A3B8;
+}
+
+.dc-ps-step.pending .dc-ps-text p {
+  color: #CBD5E1;
+}
+
+/* ---- Connector ---- */
+.dc-ps-connector {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+  padding: 0 2px;
+}
+
+.dc-ps-conn-line {
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background: #E2E8F0;
+  transition: background 0.3s ease;
+}
+
+.dc-ps-connector.done .dc-ps-conn-line {
+  background: #10B981;
+}
+
+.dc-ps-connector.half .dc-ps-conn-line {
+  background: linear-gradient(90deg, #F97316 50%, #E2E8F0 50%);
+}
+
+.dc-ps-conn-arrow {
+  color: #CBD5E1;
+  flex-shrink: 0;
+  transition: color 0.3s ease;
+}
+
+.dc-ps-connector.done .dc-ps-conn-arrow {
+  color: #10B981;
+}
+
+.dc-ps-connector.half .dc-ps-conn-arrow {
+  color: #F97316;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1200px) {
+  .dc-process-stepper {
+    padding: 18px 20px;
+    gap: 6px;
+  }
+  .dc-ps-text h4 {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .dc-process-stepper {
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .dc-ps-step {
+    flex-shrink: 0;
+  }
+  .dc-ps-connector {
+    flex-shrink: 0;
+  }
+}

@@ -1,0 +1,343 @@
+.right-panel-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.viewer-card {
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.rp-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+}
+
+.rp-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+}
+
+.rp-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mb-16 { margin-bottom: 16px; }
+.mb-12 { margin-bottom: 12px; }
+.mb-0 { margin-bottom: 0 !important; }
+.mt-16 { margin-top: 16px; }
+.ml-4 { margin-left: 4px; }
+
+/* 3D Viewer */
+.view-toggle-pills {
+  display: flex;
+  background-color: #F1F5F9;
+  border-radius: 20px;
+  padding: 2px;
+}
+
+.view-pill {
+  border: none;
+  background: transparent;
+  padding: 4px 16px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748B;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.view-pill.active {
+  background-color: #0F172A;
+  color: #fff;
+}
+
+.viewer-main-area {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #f5f5f5;
+}
+
+.viewer-main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Viewer Toolbars */
+.viewer-left-toolbar {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.v-tool-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 60px;
+  height: 60px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 10px;
+  color: #64748B;
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.v-tool-btn:hover {
+  background-color: #fff;
+  color: #0F172A;
+}
+
+.v-tool-btn.active {
+  color: #EA580C;
+  border: 1px solid #FDBA74;
+}
+
+.v-tool-btn.active svg {
+  color: #EA580C;
+}
+
+.viewer-br-toolbar {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 8px 12px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.v-icon-btn {
+  background: none;
+  border: none;
+  color: #475569;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  transition: color 0.2s;
+}
+
+.v-icon-btn:hover {
+  color: #0F172A;
+}
+
+/* Thumbnails */
+.viewer-thumbnails {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.v-thumb-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  cursor: pointer;
+  width: 110px;
+}
+
+.v-thumb-item img {
+  width: 110px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.v-thumb-item span {
+  font-size: 11px;
+  color: #64748B;
+  text-align: center;
+  font-weight: 500;
+}
+
+.v-thumb-item.active img {
+  border-color: #EA580C;
+}
+
+.v-thumb-item.active span {
+  color: #EA580C;
+}
+
+/* Info Grid */
+.info-grid-2x2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.rp-grid-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Floorplans */
+.floorplan-mini-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  height: 100%;
+}
+
+.fp-mini-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.fp-mini-item img {
+  width: 100%;
+  aspect-ratio: 1/1.5;
+  object-fit: contain;
+  background-color: #F8FAFC;
+  border-radius: 8px;
+  border: 1px solid #eaeaea;
+}
+
+.fp-mini-item span {
+  font-size: 11px;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+}
+
+/* Specs Table */
+.specs-table {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.spec-label {
+  color: #64748B;
+  width: 50%;
+}
+
+.spec-val {
+  color: #0F172A;
+  font-weight: 500;
+  width: 50%;
+  text-align: right;
+}
+
+/* Interior Mini List */
+.interior-mini-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  height: 100%;
+}
+
+.int-mini-img {
+  flex: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 80px;
+}
+
+.int-mini-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Cost Card */
+.cost-card {
+  background-color: #FAFAFA;
+}
+
+.cost-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.cost-label {
+  font-size: 12px;
+  color: #64748B;
+}
+
+.cost-big {
+  font-size: 24px;
+  font-weight: 700;
+  color: #EA580C; /* Orange */
+}
+
+.cost-breakdown {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  border-top: 1px dashed #E2E8F0;
+  padding-top: 16px;
+}
+
+.cost-part {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cost-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.cost-note {
+  font-size: 11px;
+  color: #94A3B8;
+  margin: 0;
+  margin-top: auto;
+}
+
+@media (max-width: 1024px) {
+  .info-grid-2x2 {
+    grid-template-columns: 1fr;
+  }
+  .col-span-2-mobile {
+    grid-column: span 1;
+  }
+}

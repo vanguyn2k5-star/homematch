@@ -1,0 +1,111 @@
+.customization-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.customization-title-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.customization-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 8px 0;
+}
+
+.customization-desc {
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+}
+
+.customization-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-header-outline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  color: #333;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-header-outline:hover {
+  background-color: #f9f9f9;
+}
+
+.btn-header-primary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #0F172A; /* Dark blue/black */
+  border: 1px solid #0F172A;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-header-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+  animation: shimmer-header 3s infinite;
+}
+
+@keyframes shimmer-header {
+  0% { left: -100%; }
+  20% { left: 200%; }
+  100% { left: 200%; }
+}
+
+.btn-header-primary:hover {
+  background-color: #1E293B;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .customization-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .customization-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .btn-header-outline, .btn-header-primary {
+    flex: 1;
+    justify-content: center;
+  }
+}

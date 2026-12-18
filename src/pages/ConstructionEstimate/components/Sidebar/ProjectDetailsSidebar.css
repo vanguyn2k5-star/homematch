@@ -1,0 +1,44 @@
+.ce-pds-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ce-pds-change {
+  background: none;
+  border: none;
+  color: #3B82F6;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+.ce-pds-change:hover {
+  text-decoration: underline;
+}
+
+.ce-pds-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ce-pds-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ce-pds-label {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.ce-pds-val {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0F172A;
+  text-align: right;
+  max-width: 60%;
+}

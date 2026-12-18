@@ -1,0 +1,375 @@
+.pm-map-view {
+  flex: 1;
+  position: relative;
+  background: #EEF2F6;
+  overflow: hidden;
+}
+
+/* Map Background */
+.pm-map-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.pm-map-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+}
+
+.pm-map-grid-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(0,0,0,0.01) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.01) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+
+/* ============================================
+   Floating Top Bar
+   ============================================ */
+.pm-map-topbar {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 10;
+}
+
+.pm-map-search {
+  position: relative;
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.pm-map-search input {
+  width: 100%;
+  height: 40px;
+  padding: 0 16px 0 38px;
+  border: none;
+  border-radius: 8px;
+  background: #FFFFFF;
+  font-size: 13px;
+  color: #0F172A;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  outline: none;
+}
+
+.pm-map-search input::placeholder {
+  color: #94A3B8;
+}
+
+.pm-map-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.pm-map-quickfilters {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+}
+
+.pm-qf-btn {
+  height: 40px;
+  padding: 0 14px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  transition: all 0.15s;
+}
+
+.pm-qf-btn:hover {
+  border-color: #94A3B8;
+  background: #F8FAFC;
+}
+
+.pm-qf-list {
+  margin-left: auto;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+/* ============================================
+   Dropdown Menu
+   ============================================ */
+.pm-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 8px 0;
+  min-width: 150px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 1001;
+}
+
+.pm-dropdown-item {
+  padding: 8px 16px;
+  font-size: 13px;
+  color: #334155;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.pm-dropdown-item:hover {
+  background: #F1F5F9;
+}
+
+.pm-dropdown-item.active {
+  color: #F97316;
+  font-weight: 600;
+  background: #FFF7ED;
+}
+
+/* ============================================
+   Map Labels (area names on the map)
+   ============================================ */
+.pm-map-label {
+  position: absolute;
+  font-size: 9px;
+  font-weight: 600;
+  color: rgba(100, 116, 139, 0.6);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  pointer-events: none;
+  line-height: 1.3;
+  z-index: 2;
+}
+
+/* ============================================
+   Price Markers
+   ============================================ */
+.pm-mk {
+  /* position: absolute; - handled by Leaflet now */
+  padding: 3px 10px;
+  border-radius: 14px;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  /* transform: translate(-50%, -50%); */
+  z-index: 5;
+  border: 2px solid rgba(255,255,255,0.9);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  white-space: nowrap;
+  transition: transform 0.15s, background-color 0.2s, box-shadow 0.2s;
+  display: inline-block;
+}
+
+.custom-leaflet-marker {
+  background: transparent;
+  border: none;
+}
+
+.pm-mk:hover, .pm-mk.selected {
+  transform: scale(1.15);
+  z-index: 1000 !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.pm-mk::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 5px 4px 0;
+  border-style: solid;
+}
+
+.pm-mk[data-color="orange"] { background: #F97316; }
+.pm-mk[data-color="orange"]::after { border-color: #F97316 transparent transparent; }
+
+.pm-mk[data-color="blue"] { background: #3B82F6; }
+.pm-mk[data-color="blue"]::after { border-color: #3B82F6 transparent transparent; }
+
+.pm-mk[data-color="green"] { background: #10B981; }
+.pm-mk[data-color="green"]::after { border-color: #10B981 transparent transparent; }
+
+.pm-mk[data-color="red"] { background: #EF4444; }
+.pm-mk[data-color="red"]::after { border-color: #EF4444 transparent transparent; }
+
+.pm-mk[data-color="purple"] { background: #8B5CF6; }
+.pm-mk[data-color="purple"]::after { border-color: #8B5CF6 transparent transparent; }
+
+/* ============================================
+   Bottom Controls
+   ============================================ */
+.pm-map-bottom {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 10;
+}
+
+.pm-map-bottom-l {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Toggle */
+.pm-btm-toggle {
+  background: #FFFFFF;
+  padding: 8px 14px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #0F172A;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.pm-toggle-track {
+  width: 32px;
+  height: 18px;
+  border-radius: 9px;
+  background: #CBD5E1;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.pm-toggle-track.active {
+  background: #3B82F6;
+}
+
+.pm-toggle-knob {
+  position: absolute;
+  top: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  transition: left 0.2s;
+}
+
+.pm-toggle-track.active .pm-toggle-knob {
+  left: calc(100% - 16px);
+}
+
+.pm-toggle-track:not(.active) .pm-toggle-knob {
+  left: 2px;
+}
+
+/* Legend */
+.pm-btm-legend {
+  background: #FFFFFF;
+  padding: 8px 16px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.pm-lg-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.pm-lg-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Right Controls */
+.pm-map-bottom-r {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.pm-zoom-ctrl {
+  background: #FFFFFF;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.pm-zoom-ctrl button {
+  width: 34px;
+  height: 34px;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334155;
+  cursor: pointer;
+}
+
+.pm-zoom-ctrl button:hover {
+  background: #F1F5F9;
+}
+
+.pm-zoom-div {
+  height: 1px;
+  background: #E2E8F0;
+}
+
+.pm-ctrl-icon {
+  width: 34px;
+  height: 34px;
+  background: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334155;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  cursor: pointer;
+}
+
+.pm-ctrl-sat {
+  background: rgba(15, 23, 42, 0.75);
+  color: #FFFFFF;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+}

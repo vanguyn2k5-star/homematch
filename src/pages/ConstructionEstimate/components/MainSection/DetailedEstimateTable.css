@@ -1,0 +1,79 @@
+.ce-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ce-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ce-table th {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  padding: 12px 16px;
+  border-bottom: 1px solid #E2E8F0;
+  background: #F8FAFC;
+}
+
+.ce-table td {
+  padding: 12px 16px;
+  font-size: 13px;
+  color: #334155;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.ce-tr-group {
+  background: #F8FAFC;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.ce-tr-group:hover {
+  background: #F1F5F9;
+}
+
+.ce-group-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #0F172A;
+}
+.ce-group-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: #E0E7FF;
+  color: #4F46E5;
+  border-radius: 50%;
+}
+
+.ce-tr-item td {
+  background: #FFFFFF;
+}
+
+.ce-item-name {
+  padding-left: 28px;
+  color: #475569;
+}
+
+.ce-tr-total td {
+  font-size: 15px;
+  font-weight: 800;
+  color: #0F172A;
+  background: #F8FAFC;
+  padding: 16px;
+  border-top: 2px solid #E2E8F0;
+  border-bottom: none;
+}
+
+.ce-table-note {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #64748B;
+  padding-left: 16px;
+}

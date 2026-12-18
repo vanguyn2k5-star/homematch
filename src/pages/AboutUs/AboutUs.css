@@ -1,0 +1,16 @@
+.about-page {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #fff;
+  font-family: 'Inter', sans-serif;
+  color: #0F172A;
+}
+
+.about-page section {
+  width: 100%;
+}
+
+.about-features-container {
+  padding: 0;
+  background-color: #fff;
+}

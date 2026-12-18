@@ -1,0 +1,119 @@
+.ce-page {
+  background: #F8FAFC;
+  min-height: 100vh;
+  padding-bottom: 48px;
+}
+
+.ce-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Breadcrumb */
+.ce-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0 12px;
+  font-size: 13px;
+  color: #64748B;
+}
+.ce-breadcrumb a { color: #64748B; text-decoration: none; transition: color 0.2s; }
+.ce-breadcrumb a:hover { color: #3B82F6; }
+.ce-breadcrumb span { font-weight: 600; color: #0F172A; }
+
+/* Header */
+.ce-header {
+  margin-bottom: 20px;
+}
+.ce-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
+}
+.ce-subtitle {
+  font-size: 15px;
+  color: #64748B;
+  margin: 0;
+  max-width: 700px;
+  line-height: 1.5;
+}
+
+/* Common Block Styles */
+.ce-block {
+  background: #FFFFFF;
+  border: 1px solid #F1F5F9;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 20px -5px rgba(0,0,0,0.03);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.ce-block:hover {
+  box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+  border-color: #E2E8F0;
+}
+
+.ce-block-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 20px;
+  letter-spacing: -0.3px;
+}
+
+/* 2-Column Layout */
+.ce-content {
+  display: flex;
+  gap: 20px;
+}
+
+.ce-main {
+  flex: 1;
+  min-width: 0; /* prevent flex blowout */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ce-main > .ce-block {
+  margin-bottom: 0;
+}
+
+.ce-sidebar {
+  width: 320px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ce-sidebar > .ce-block {
+  margin-bottom: 0;
+}
+
+@media (max-width: 1024px) {
+  .ce-content {
+    flex-direction: column;
+  }
+  .ce-sidebar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .ce-container {
+    padding: 0 12px;
+  }
+  .ce-title {
+    font-size: clamp(20px, 5vw, 24px);
+  }
+  .ce-block {
+    padding: 16px;
+    border-radius: 12px;
+  }
+}

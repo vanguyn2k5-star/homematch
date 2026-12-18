@@ -1,0 +1,119 @@
+.cm-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #F8FAFC;
+  overflow: hidden;
+}
+
+.cm-body {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 65px);
+  overflow: hidden;
+}
+
+.cm-main {
+  flex: 1;
+  overflow-y: auto;
+  position: relative;
+}
+
+.cm-content-wrapper {
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cm-grid-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Row 1 */
+.cm-row-1 {
+  display: grid;
+  grid-template-columns: 3fr 5fr 3fr;
+  gap: 24px;
+}
+
+.cm-col-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.cm-col-center {
+  display: flex;
+  flex-direction: column;
+}
+
+.cm-col-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Row 2 */
+.cm-row-2 {
+  display: grid;
+  grid-template-columns: 8fr 3fr;
+  gap: 24px;
+}
+
+.cm-col-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.cm-col-side {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Row 3 */
+.cm-row-3 {
+  display: grid;
+  grid-template-columns: 3fr 5fr 3fr;
+  gap: 24px;
+}
+
+.cm-col-left-3 {
+  display: flex;
+  flex-direction: column;
+}
+
+.cm-col-center-3 {
+  display: flex;
+  flex-direction: column;
+}
+
+.cm-col-right-3 {
+  display: flex;
+  flex-direction: column;
+}
+
+.cm-card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  padding: 24px;
+  height: 100%;
+}
+
+.cm-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 16px 0;
+}
+
+@media (max-width: 1200px) {
+  .cm-row-1, .cm-row-2, .cm-row-3 {
+    grid-template-columns: 1fr;
+  }
+}

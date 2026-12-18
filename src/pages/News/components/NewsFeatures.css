@@ -1,0 +1,94 @@
+.news-features-wrapper {
+  padding: 32px 0 0 0;
+  background-color: transparent; /* Changed to transparent so it blends perfectly if there is a background */
+}
+
+.news-features-box {
+  background-color: #fff;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  padding: 32px 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+}
+
+.news-features-title {
+  text-align: left;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 32px;
+}
+
+.news-features-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* So dividers can be full height if needed */
+  gap: 24px;
+}
+
+.feature-divider {
+  width: 1px;
+  background-color: #E2E8F0;
+  margin: 0 12px;
+  flex-shrink: 0;
+}
+
+.news-features-row .feature-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0; /* Fix flex overflow */
+}
+
+.news-features-row .feature-icon-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: #FFF7ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.news-features-row .feature-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0; /* Fix flex overflow */
+}
+
+.news-features-row .feature-text h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.news-features-row .feature-text p {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+  .news-features-row {
+    flex-wrap: wrap;
+  }
+  .news-features-row .feature-item {
+    min-width: 45%;
+    margin-bottom: 24px;
+  }
+  .feature-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .news-features-row .feature-item {
+    min-width: 100%;
+  }
+}

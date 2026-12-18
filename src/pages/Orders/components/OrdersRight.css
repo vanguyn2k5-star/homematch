@@ -1,0 +1,223 @@
+.or-container {
+  width: 340px;
+  background: #FFFFFF;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.or-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.or-block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.or-block-header h3, .or-block-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0;
+}
+
+.or-block-title {
+  margin-bottom: 16px;
+}
+
+.or-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3B82F6;
+  text-decoration: none;
+}
+
+.or-link:hover {
+  text-decoration: underline;
+}
+
+.or-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.or-stat-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.or-stat-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.or-sc-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.or-sc-icon.blue { background: #EFF6FF; color: #3B82F6; }
+.or-sc-icon.green { background: #ECFDF5; color: #10B981; }
+.or-sc-icon.orange { background: #FFF7ED; color: #EA580C; }
+.or-sc-icon.purple { background: #FAF5FF; color: #9333EA; }
+.or-sc-icon.red { background: #FEF2F2; color: #EF4444; }
+.or-sc-icon.gray { background: #F1F5F9; color: #64748B; }
+
+.or-sc-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.or-sc-title {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 2px;
+}
+
+.or-sc-value {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 2px;
+}
+
+.or-sc-desc {
+  font-size: 10px;
+  color: #94A3B8;
+}
+
+/* Thao tác nhanh */
+.or-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.or-action-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 12px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.or-action-card:hover {
+  border-color: #CBD5E1;
+  background: #F8FAFC;
+}
+
+.or-ac-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.or-ac-icon.blue { background: #EFF6FF; color: #3B82F6; }
+.or-ac-icon.green { background: #ECFDF5; color: #10B981; }
+.or-ac-icon.orange { background: #FFF7ED; color: #EA580C; }
+
+.or-ac-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.3;
+}
+
+/* Cần hỗ trợ */
+.or-support {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border-radius: 12px;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.or-support-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 65%;
+}
+
+.or-support-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 8px 0;
+}
+
+.or-support-desc {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0 0 16px 0;
+  line-height: 1.5;
+}
+
+.or-support-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1E293B;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+  z-index: 2;
+}
+
+.or-support-btn:hover {
+  background: #F8FAFC;
+  border-color: #CBD5E1;
+}
+
+.or-support-img {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 80px;
+  z-index: 1;
+}
+
+@media (max-width: 1024px) {
+  .or-container {
+    width: 100%;
+    height: auto;
+  }
+}

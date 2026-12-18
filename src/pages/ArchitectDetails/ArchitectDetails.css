@@ -1,0 +1,86 @@
+.architect-details-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #F8FAFC;
+  overflow: hidden;
+}
+
+.architect-details-body {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 65px);
+  overflow: hidden;
+}
+
+.architect-details-main {
+  flex: 1;
+  overflow-y: auto;
+  position: relative;
+}
+
+.ad-content-wrapper {
+  padding: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.ad-content-inner {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ad-grid-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.ad-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ad-side-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 1200px) {
+  .ad-grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .architect-details-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .architect-details-body {
+    height: auto;
+    overflow: visible;
+    flex-direction: column;
+  }
+
+  .ad-content-inner {
+    padding: 16px 12px;
+  }
+
+  .ad-grid-container {
+    gap: 16px;
+  }
+}
+
+#section-overview,
+#section-portfolio,
+#section-reviews,
+#section-services,
+#section-schedule {
+  scroll-margin-top: 80px;
+}

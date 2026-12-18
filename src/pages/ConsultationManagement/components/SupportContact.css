@@ -1,0 +1,42 @@
+.cm-sc-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cm-sc-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #BFDBFE;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cm-sc-icon-wrap .text-blue {
+  color: #3B82F6;
+}
+
+.cm-sc-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cm-sc-hotline {
+  font-size: 13px;
+  color: #0F172A;
+  margin: 0;
+}
+
+.cm-sc-hotline strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cm-sc-hours {
+  font-size: 11px;
+  color: #64748B;
+  margin: 0;
+}

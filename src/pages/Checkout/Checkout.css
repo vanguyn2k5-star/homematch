@@ -1,0 +1,32 @@
+.co-page { display: flex; flex-direction: column; min-height: 100vh; background: #fff; }
+
+/* ===== HEADER ===== */
+.co-header { display: flex; align-items: center; gap: 20px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #E5E7EB; position: sticky; top: 0; z-index: 100; }
+.co-header-left { display: flex; align-items: center; }
+.co-logo { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+.co-logo-icon { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; }
+.co-logo-name { font-size: 15px; font-weight: 800; color: #1E293B; letter-spacing: 0.5px; display: block; line-height: 1.1; }
+.co-logo-tag { font-size: 10px; color: #94A3B8; display: block; }
+
+.co-search-bar { flex: 1; max-width: 600px; display: flex; align-items: center; gap: 8px; padding: 0 16px; height: 42px; background: #F3F4F6; border-radius: 20px; margin: 0 40px; }
+.co-search-icon { color: #94A3B8; flex-shrink: 0; }
+.co-search-bar input { flex: 1; border: none; outline: none; background: transparent; font-size: 13px; color: #334155; }
+.co-search-bar input::placeholder { color: #94A3B8; }
+.co-search-shortcut { font-size: 11px; color: #9CA3AF; background: transparent; padding: 2px 6px; border-radius: 4px; border: 1px solid #E5E7EB; }
+
+.co-header-right { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.co-notif-btn { position: relative; background: none; border: none; color: #475569; cursor: pointer; padding: 6px; border-radius: 8px; }
+.co-notif-btn:hover { background: #F1F5F9; }
+.co-badge { position: absolute; top: 0; right: 0; min-width: 16px; height: 16px; border-radius: 8px; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center; color: #fff; padding: 0 4px; background: #EA580C; }
+
+.co-user-info { display: flex; align-items: center; gap: 10px; padding: 4px 8px; border-radius: 10px; cursor: pointer; }
+.co-user-info:hover { background: #F8FAFC; }
+.co-user-avatar { width: 36px; height: 36px; border-radius: 50%; border: 2px solid #EA580C; }
+.co-user-name { font-size: 13px; font-weight: 700; color: #1E293B; display: block; line-height: 1.2; }
+.co-user-role { font-size: 10px; color: #EA580C; font-weight: 600; display: block; }
+.co-user-chevron { color: #94A3B8; }
+
+/* ===== BODY ===== */
+.co-body { display: flex; flex: 1; overflow: hidden; }
+
+@media (max-width: 1200px) { .co-body { flex-direction: column; } }

@@ -1,0 +1,103 @@
+.pm-hd {
+  margin-bottom: 24px;
+}
+
+/* Breadcrumb */
+.pm-hd-bread {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 0 16px 0;
+  font-size: 13px;
+  color: #64748B;
+}
+
+.pm-hd-bread a {
+  color: #64748B;
+  text-decoration: none;
+}
+
+.pm-hd-bread a:hover {
+  color: #3B82F6;
+}
+
+.pm-hd-bread span {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+/* Header Row */
+.pm-hd-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.pm-hd-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pm-hd-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.pm-hd-sub {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0;
+}
+
+/* Action Buttons */
+.pm-hd-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.pm-hd-btn {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.pm-hd-btn.outline {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #334155;
+}
+
+.pm-hd-btn.outline:hover {
+  background: #F8FAFC;
+  border-color: #94A3B8;
+}
+
+.pm-hd-btn.primary {
+  background: #0F172A;
+  color: #FFFFFF;
+  border: none;
+}
+
+.pm-hd-btn.primary:hover {
+  background: #1E293B;
+}
+
+@media (max-width: 1024px) {
+  .pm-hd-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

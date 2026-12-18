@@ -1,0 +1,97 @@
+.mj-overview-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.mj-jo-progress-area {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.mj-jo-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: conic-gradient(#10B981 0% 22%, #E2E8F0 22% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mj-jo-circle-inner {
+  width: 60px;
+  height: 60px;
+  background: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mj-jo-circle-inner .percent {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.mj-jo-progress-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.mj-jo-pt-title {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0 0 4px 0;
+}
+
+.mj-jo-pt-value {
+  font-size: 14px;
+  color: #0F172A;
+  margin: 0;
+}
+
+.mj-jo-pt-value span {
+  font-weight: 700;
+  color: #10B981;
+}
+
+.mj-jo-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mj-jo-step-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #E2E8F0;
+}
+
+.mj-jo-step-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.mj-jo-step-item .icon.completed { color: #10B981; }
+.mj-jo-step-item .icon.active { color: #3B82F6; }
+.mj-jo-step-item .icon.pending { color: #CBD5E1; }
+
+.mj-jo-step-item .label {
+  flex: 1;
+  font-size: 12px;
+  color: #475569;
+}
+
+.mj-jo-step-item .status-text {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.mj-jo-step-item.completed .status-text { color: #10B981; }
+.mj-jo-step-item.active .status-text { color: #3B82F6; }
+.mj-jo-step-item.pending .status-text { color: #94A3B8; }

@@ -1,0 +1,1673 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* ============================================================
+   HOMEMATCH DESIGN TOKEN SYSTEM
+   ============================================================
+   Surface hierarchy (light → dark):
+     Page → Section → Card → Elevated → Modal → Dropdown
+   ============================================================ */
+
+:root {
+  /* --- Brand --- */
+  --brand-primary: #C09A6E;
+  --brand-primary-hover: #D4A96F;
+  --brand-primary-active: #A8865E;
+  --brand-secondary: #F59E0B;
+
+  /* --- Backgrounds (Surface Hierarchy) --- */
+  --bg-page: #F9F9FB;
+  --bg-section: #F1F5F9;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --bg-modal: #FFFFFF;
+  --bg-dropdown: #FFFFFF;
+  --bg-input: #F3F4F6;
+  --bg-hover: #F1F5F9;
+  --bg-active: #E2E8F0;
+  --bg-selected: #FEF3C7;
+  --bg-skeleton: #E2E8F0;
+  --bg-code: #F3F4F6;
+
+  /* --- Text (Hierarchy) --- */
+  --text-heading: #111827;
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+  --text-tertiary: #94A3B8;
+  --text-muted: #CBD5E1;
+  --text-disabled: #D1D5DB;
+  --text-placeholder: #9CA3AF;
+  --text-inverse: #FFFFFF;
+  --text-link: #2563EB;
+  --text-link-hover: #1D4ED8;
+  --text-price: #B45309;
+
+  /* --- Borders --- */
+  --border-primary: #E5E7EB;
+  --border-secondary: #F3F4F6;
+  --border-input: #D1D5DB;
+  --border-input-focus: #C09A6E;
+  --border-divider: #F1F5F9;
+
+  /* --- Shadows --- */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* --- Semantic Status Colors --- */
+  --success: #16A34A;
+  --success-bg: #F0FDF4;
+  --success-border: #BBF7D0;
+  --warning: #D97706;
+  --warning-bg: #FFFBEB;
+  --warning-border: #FDE68A;
+  --error: #DC2626;
+  --error-bg: #FEF2F2;
+  --error-border: #FECACA;
+  --info: #2563EB;
+  --info-bg: #EFF6FF;
+  --info-border: #BFDBFE;
+
+  /* --- Radius --- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* --- Overlay --- */
+  --overlay: rgba(0, 0, 0, 0.5);
+  --overlay-light: rgba(0, 0, 0, 0.3);
+
+  /* --- Scrollbar --- */
+  --scrollbar-track: #F1F5F9;
+  --scrollbar-thumb: #CBD5E1;
+  --scrollbar-thumb-hover: #94A3B8;
+
+  /* --- Legacy support (backward compat with older components) --- */
+  --primary-dark: #12151C;
+  --primary-gold: #C09A6E;
+  --text-main: #FFFFFF;
+  --bg-light: #F9F9FB;
+  --border-color: #E5E7EB;
+}
+
+/* ============================================================
+   DARK MODE TOKEN OVERRIDES
+   ============================================================
+   Surface hierarchy (darkest → lightest):
+     Page #0B0F19 → Section #111827 → Card #1E293B → Elevated #283548 → Modal #1E293B → Dropdown #283548
+   ============================================================ */
+
+body.dark-mode {
+  /* --- Backgrounds (Surface Hierarchy) --- */
+  --bg-page: #0B0F19;
+  --bg-section: #111827;
+  --bg-card: #1E293B;
+  --bg-elevated: #283548;
+  --bg-modal: #1E293B;
+  --bg-dropdown: #283548;
+  --bg-input: #1E293B;
+  --bg-hover: #334155;
+  --bg-active: #475569;
+  --bg-selected: #422006;
+  --bg-skeleton: #334155;
+  --bg-code: #1E293B;
+
+  /* --- Text (Hierarchy) --- */
+  --text-heading: #F1F5F9;
+  --text-primary: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --text-tertiary: #64748B;
+  --text-muted: #475569;
+  --text-disabled: #4B5563;
+  --text-placeholder: #64748B;
+  --text-inverse: #0F172A;
+  --text-link: #60A5FA;
+  --text-link-hover: #93C5FD;
+  --text-price: #FBBF24;
+
+  /* --- Borders --- */
+  --border-primary: #334155;
+  --border-secondary: #1E293B;
+  --border-input: #475569;
+  --border-input-focus: #D4A96F;
+  --border-divider: #1E293B;
+
+  /* --- Shadows (softer in dark) --- */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-elevated: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-modal: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+
+  /* --- Semantic Status Colors (muted for dark) --- */
+  --success: #22C55E;
+  --success-bg: rgba(34, 197, 94, 0.15);
+  --success-border: rgba(34, 197, 94, 0.3);
+  --warning: #F59E0B;
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  --warning-border: rgba(245, 158, 11, 0.3);
+  --error: #EF4444;
+  --error-bg: rgba(239, 68, 68, 0.15);
+  --error-border: rgba(239, 68, 68, 0.3);
+  --info: #3B82F6;
+  --info-bg: rgba(59, 130, 246, 0.15);
+  --info-border: rgba(59, 130, 246, 0.3);
+
+  /* --- Overlay --- */
+  --overlay: rgba(0, 0, 0, 0.7);
+  --overlay-light: rgba(0, 0, 0, 0.5);
+
+  /* --- Scrollbar --- */
+  --scrollbar-track: #1E293B;
+  --scrollbar-thumb: #475569;
+  --scrollbar-thumb-hover: #64748B;
+
+  /* --- Legacy compat --- */
+  --primary-dark: #0B0F19;
+  --bg-light: #0B0F19;
+  --text-main: #F1F5F9;
+  --border-color: #334155;
+}
+
+
+/* ============================================================
+   BASE RESET + DEFAULTS
+   ============================================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+#root {
+  overflow-x: hidden;
+  max-width: 100vw;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  touch-action: manipulation;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  touch-action: manipulation;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Dark sections (Hero, Footer) — keep as-is */
+.dark-section {
+  background-color: var(--primary-dark);
+  color: var(--text-inverse);
+}
+
+/* Section titles: responsive clamp, no premature wrapping issues, no overflow */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.35rem, 3.5vw, 2rem) !important;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+  white-space: normal !important;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  font-size: clamp(0.875rem, 2vw, 1rem) !important;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+
+/* ============================================================
+   GLOBAL DARK MODE OVERRIDES
+   ============================================================
+   These wildcard selectors catch ALL backgrounds/colors
+   that were hardcoded in individual CSS files.
+   ============================================================ */
+
+/* --- Page-level backgrounds --- */
+body.dark-mode {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+/* --- All headings --- */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+  color: var(--text-heading) !important;
+}
+
+/* --- Body text --- */
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode label,
+body.dark-mode td,
+body.dark-mode th {
+  color: var(--text-primary) !important;
+}
+
+/* --- Secondary text (descriptions, subtitles, metadata) --- */
+body.dark-mode .section-subtitle,
+body.dark-mode .set-page-desc,
+body.dark-mode .set-item-desc,
+body.dark-mode .set-overview-desc,
+body.dark-mode .project-location,
+body.dark-mode .card-location,
+body.dark-mode .fm-card-location {
+  color: var(--text-secondary) !important;
+}
+
+/* --- Spans: NOT blanket override (preserves brand/icon colors) --- */
+body.dark-mode span {
+  color: inherit;
+}
+
+/* ============================================================
+   CARD / SURFACE SYSTEM
+   ============================================================
+   Wildcard: any element with "card" in its class
+   + explicit common containers
+   ============================================================ */
+
+body.dark-mode [class*="card"],
+body.dark-mode [class*="Card"] {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-primary) !important;
+}
+
+/* --- Explicit surfaces --- */
+body.dark-mode .db-sidebar,
+body.dark-mode .db-header,
+body.dark-mode .sn-nav,
+body.dark-mode .set-layout,
+body.dark-mode .bg-white,
+body.dark-mode .set-overview-card,
+body.dark-mode .prediction-widget,
+body.dark-mode .project-content {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-primary) !important;
+}
+
+/* --- Page/Section backgrounds --- */
+body.dark-mode .db-page,
+body.dark-mode .db-body,
+body.dark-mode .set-body,
+body.dark-mode .set-content,
+body.dark-mode .search-page,
+body.dark-mode .prediction-page,
+body.dark-mode .news-page,
+body.dark-mode .design-page,
+body.dark-mode .architects-page,
+body.dark-mode .buy-house-page,
+body.dark-mode .buy-land-page,
+body.dark-mode .property-details-page,
+body.dark-mode .property-map-page,
+body.dark-mode .profile-page,
+body.dark-mode .wallet-page,
+body.dark-mode .cart-page,
+body.dark-mode .checkout-page,
+body.dark-mode .orders-page,
+body.dark-mode .messages-page,
+body.dark-mode .notifications-page,
+body.dark-mode .favorites-page,
+body.dark-mode .my-home-page,
+body.dark-mode .my-projects-page,
+body.dark-mode .consultation-page,
+body.dark-mode .construction-estimate-page,
+body.dark-mode .help-center-page,
+body.dark-mode .about-us-page,
+body.dark-mode .find-my-home-page,
+body.dark-mode .real-estate-market-page,
+body.dark-mode .explore-area-page,
+body.dark-mode .personalized-results-page,
+body.dark-mode .project-collaboration-page {
+  background-color: var(--bg-page) !important;
+}
+
+/* Catch-all for common background containers */
+body.dark-mode [class*="-page"],
+body.dark-mode [class*="-body"],
+body.dark-mode [class*="-wrapper"] {
+  background-color: var(--bg-page);
+}
+
+/* --- Sections within pages --- */
+body.dark-mode [class*="-section"]:not(.dark-section):not(.footer-section):not(.hero-section) {
+  background-color: transparent;
+}
+
+/* ============================================================
+   SIDEBAR / NAVIGATION
+   ============================================================ */
+
+body.dark-mode .db-sidebar {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode .db-sidebar-item {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .db-sidebar-item:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+body.dark-mode .db-sidebar-item.active {
+  background-color: rgba(192, 154, 110, 0.15) !important;
+  color: var(--brand-primary) !important;
+}
+
+body.dark-mode .db-sidebar-divider {
+  background: var(--border-primary) !important;
+}
+
+body.dark-mode .db-sidebar-label {
+  color: var(--text-tertiary) !important;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+body.dark-mode .db-header {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode .db-logo-name {
+  color: var(--text-heading) !important;
+}
+
+body.dark-mode .db-search-bar {
+  background-color: var(--bg-input) !important;
+}
+
+body.dark-mode .db-search-bar input {
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .db-search-bar input::placeholder {
+  color: var(--text-placeholder) !important;
+}
+
+body.dark-mode .db-search-shortcut {
+  color: var(--text-tertiary) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode .db-notif-btn {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode .db-notif-btn:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+body.dark-mode .db-user-name {
+  color: var(--text-heading) !important;
+}
+
+body.dark-mode .db-user-info:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* ============================================================
+   FORMS: INPUT / SELECT / TEXTAREA
+   ============================================================ */
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea,
+body.dark-mode .set-input,
+body.dark-mode [class*="-input"],
+body.dark-mode [class*="-select"],
+body.dark-mode [class*="-textarea"] {
+  background-color: var(--bg-input) !important;
+  border-color: var(--border-input) !important;
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode input:focus,
+body.dark-mode select:focus,
+body.dark-mode textarea:focus {
+  border-color: var(--border-input-focus) !important;
+  outline-color: var(--brand-primary) !important;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+  color: var(--text-placeholder) !important;
+}
+
+body.dark-mode input:disabled,
+body.dark-mode select:disabled,
+body.dark-mode textarea:disabled {
+  background-color: var(--bg-section) !important;
+  color: var(--text-disabled) !important;
+  cursor: not-allowed;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+/* Primary buttons - keep brand color */
+body.dark-mode .set-btn-primary,
+body.dark-mode [class*="btn-primary"] {
+  background-color: var(--brand-primary) !important;
+  color: var(--text-inverse) !important;
+  border-color: var(--brand-primary) !important;
+}
+
+body.dark-mode .set-btn-primary:hover,
+body.dark-mode [class*="btn-primary"]:hover {
+  background-color: var(--brand-primary-hover) !important;
+}
+
+/* Secondary/Outline buttons */
+body.dark-mode .set-btn-secondary,
+body.dark-mode .set-btn-outline,
+body.dark-mode [class*="btn-secondary"],
+body.dark-mode [class*="btn-outline"] {
+  background-color: var(--bg-elevated) !important;
+  border-color: var(--border-input) !important;
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode .set-btn-secondary:hover,
+body.dark-mode .set-btn-outline:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* Danger buttons */
+body.dark-mode .set-btn-danger,
+body.dark-mode [class*="btn-danger"] {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+  color: #EF4444 !important;
+  border-color: rgba(239, 68, 68, 0.3) !important;
+}
+
+/* Ghost/Text buttons */
+body.dark-mode [class*="btn-ghost"],
+body.dark-mode [class*="btn-text"] {
+  color: var(--text-secondary) !important;
+}
+
+body.dark-mode [class*="btn-ghost"]:hover,
+body.dark-mode [class*="btn-text"]:hover {
+  background-color: var(--bg-hover) !important;
+  color: var(--text-primary) !important;
+}
+
+/* ============================================================
+   BORDERS / DIVIDERS
+   ============================================================ */
+
+body.dark-mode .set-item,
+body.dark-mode .set-session-item,
+body.dark-mode .set-radio-item,
+body.dark-mode .sn-header,
+body.dark-mode .set-modal-header,
+body.dark-mode .set-modal-footer,
+body.dark-mode [class*="-divider"],
+body.dark-mode [class*="-separator"],
+body.dark-mode hr {
+  border-color: var(--border-primary) !important;
+}
+
+/* ============================================================
+   HOVER STATES
+   ============================================================ */
+
+body.dark-mode .set-item:hover,
+body.dark-mode .set-radio-item:hover,
+body.dark-mode .sn-item:hover,
+body.dark-mode [class*="card"]:hover {
+  box-shadow: var(--shadow-md);
+}
+
+body.dark-mode .set-item:hover,
+body.dark-mode .set-radio-item:hover,
+body.dark-mode .sn-item:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* ============================================================
+   BADGES / TAGS / STATUS
+   ============================================================ */
+
+body.dark-mode .set-badge-green,
+body.dark-mode [class*="badge-green"],
+body.dark-mode [class*="badge-success"] {
+  background-color: var(--success-bg) !important;
+  color: var(--success) !important;
+  border: 1px solid var(--success-border);
+}
+
+body.dark-mode .set-badge-orange,
+body.dark-mode [class*="badge-orange"],
+body.dark-mode [class*="badge-warning"] {
+  background-color: var(--warning-bg) !important;
+  color: var(--warning) !important;
+  border: 1px solid var(--warning-border);
+}
+
+body.dark-mode .set-badge-blue,
+body.dark-mode [class*="badge-blue"],
+body.dark-mode [class*="badge-info"] {
+  background-color: var(--info-bg) !important;
+  color: var(--info) !important;
+  border: 1px solid var(--info-border);
+}
+
+body.dark-mode .set-badge-red,
+body.dark-mode [class*="badge-red"],
+body.dark-mode [class*="badge-error"],
+body.dark-mode [class*="badge-danger"] {
+  background-color: var(--error-bg) !important;
+  color: var(--error) !important;
+  border: 1px solid var(--error-border);
+}
+
+/* ============================================================
+   MODAL / DROPDOWN / POPOVER / TOOLTIP
+   ============================================================ */
+
+body.dark-mode [class*="modal"],
+body.dark-mode [class*="Modal"] {
+  background-color: var(--bg-modal) !important;
+  border-color: var(--border-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode [class*="dropdown"],
+body.dark-mode [class*="Dropdown"],
+body.dark-mode [class*="popover"],
+body.dark-mode [class*="Popover"],
+body.dark-mode [class*="menu"]:not(.header-nav):not(.nav-menu) {
+  background-color: var(--bg-dropdown) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode [class*="tooltip"],
+body.dark-mode [class*="Tooltip"] {
+  background-color: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-primary) !important;
+}
+
+/* Modal overlay */
+body.dark-mode .set-modal-overlay,
+body.dark-mode [class*="overlay"] {
+  background-color: var(--overlay) !important;
+}
+
+/* ============================================================
+   TABLES
+   ============================================================ */
+
+body.dark-mode table,
+body.dark-mode thead,
+body.dark-mode tbody {
+  background-color: var(--bg-card) !important;
+}
+
+body.dark-mode th {
+  background-color: var(--bg-section) !important;
+  color: var(--text-heading) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode tr {
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* ============================================================
+   SETTINGS-SPECIFIC
+   ============================================================ */
+
+body.dark-mode .set-address-card {
+  background-color: var(--bg-elevated) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode .sn-nav {
+  background-color: var(--bg-card) !important;
+}
+
+body.dark-mode .sn-item.active {
+  background-color: rgba(192, 154, 110, 0.12) !important;
+  color: var(--brand-primary) !important;
+}
+
+/* ============================================================
+   PRICE / IMPORTANT DATA
+   ============================================================ */
+
+body.dark-mode .project-price,
+body.dark-mode .card-price,
+body.dark-mode .fm-card-price,
+body.dark-mode [class*="-price"] {
+  color: var(--text-price) !important;
+}
+
+/* ============================================================
+   LINKS
+   ============================================================ */
+
+body.dark-mode .view-all-link,
+body.dark-mode a[class*="-link"]:not([class*="nav"]) {
+  color: var(--text-link) !important;
+}
+
+body.dark-mode .view-all-link:hover {
+  color: var(--text-link-hover) !important;
+}
+
+/* ============================================================
+   NAVIGATION BUTTONS (prev/next arrows)
+   ============================================================ */
+
+body.dark-mode .nav-btn,
+body.dark-mode .prev-btn,
+body.dark-mode .next-btn {
+  background-color: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode .nav-btn:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* ============================================================
+   ICON COLORS (ensure visible)
+   ============================================================ */
+
+body.dark-mode [class*="icon-wrap"] {
+  background-color: var(--bg-elevated) !important;
+}
+
+body.dark-mode svg {
+  /* Default: inherit parent color. Don't force any fill. */
+}
+
+/* Icons that use currentColor will auto-adapt */
+body.dark-mode .text-gray,
+body.dark-mode [class*="text-gray"] {
+  color: var(--text-tertiary) !important;
+}
+
+/* ============================================================
+   SEARCH PAGES / FILTERS
+   ============================================================ */
+
+body.dark-mode [class*="sidebar"],
+body.dark-mode [class*="Sidebar"] {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode [class*="filter"],
+body.dark-mode [class*="Filter"] {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-primary) !important;
+}
+
+/* ============================================================
+   MESSAGES / CHAT
+   ============================================================ */
+
+body.dark-mode [class*="message-list"],
+body.dark-mode [class*="MessagesList"],
+body.dark-mode [class*="chat-area"],
+body.dark-mode [class*="ChatArea"] {
+  background-color: var(--bg-page) !important;
+}
+
+body.dark-mode [class*="message-bubble"],
+body.dark-mode [class*="chat-bubble"] {
+  background-color: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+}
+
+body.dark-mode [class*="message-own"],
+body.dark-mode [class*="chat-own"] {
+  background-color: rgba(192, 154, 110, 0.2) !important;
+}
+
+/* ============================================================
+   NOTIFICATIONS
+   ============================================================ */
+
+body.dark-mode [class*="notification-item"],
+body.dark-mode [class*="NotificationItem"] {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-primary) !important;
+}
+
+body.dark-mode [class*="notification-item"].unread,
+body.dark-mode [class*="notification-item"][class*="unread"] {
+  background-color: var(--bg-elevated) !important;
+}
+
+/* ============================================================
+   WALLET / ORDERS / CART
+   ============================================================ */
+
+body.dark-mode [class*="wallet-"],
+body.dark-mode [class*="wsc-"],
+body.dark-mode [class*="order-"],
+body.dark-mode [class*="cart-"],
+body.dark-mode [class*="checkout-"] {
+  background-color: var(--bg-card);
+  border-color: var(--border-primary);
+  color: var(--text-primary);
+}
+
+/* ============================================================
+   TOAST / SNACKBAR
+   ============================================================ */
+
+body.dark-mode .set-toast,
+body.dark-mode [class*="toast"] {
+  background-color: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-primary) !important;
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* ============================================================
+   SKELETON / LOADING STATES
+   ============================================================ */
+
+body.dark-mode [class*="skeleton"],
+body.dark-mode [class*="Skeleton"] {
+  background-color: var(--bg-skeleton) !important;
+}
+
+/* ============================================================
+   SCROLLBAR (Custom)
+   ============================================================ */
+
+body.dark-mode ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+body.dark-mode ::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* Firefox */
+body.dark-mode * {
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* ============================================================
+   TEXT SELECTION
+   ============================================================ */
+
+body.dark-mode ::selection {
+  background: rgba(192, 154, 110, 0.3);
+  color: var(--text-heading);
+}
+
+/* ============================================================
+   FOCUS RING (Accessibility)
+   ============================================================ */
+
+body.dark-mode *:focus-visible {
+  outline: 2px solid var(--brand-primary) !important;
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   IMAGES — DO NOT DARKEN
+   Images of properties, designs, architects, avatars
+   must retain original colors.
+   ============================================================ */
+
+body.dark-mode img,
+body.dark-mode video,
+body.dark-mode canvas,
+body.dark-mode picture {
+  /* Explicitly do NOT apply any filter */
+  filter: none !important;
+}
+
+/* ============================================================
+   GLASSMORPHISM / BACKDROP
+   ============================================================ */
+
+body.dark-mode [class*="glass"],
+body.dark-mode [class*="backdrop"] {
+  background-color: rgba(30, 41, 59, 0.8) !important;
+  border-color: rgba(71, 85, 105, 0.3) !important;
+}
+
+/* ============================================================
+   SPECIFIC HARDCODED COLOR OVERRIDES
+   These catch the most common hardcoded white backgrounds
+   that appear across 190+ CSS files
+   ============================================================ */
+
+/* White backgrounds on any element */
+body.dark-mode [style*="background: white"],
+body.dark-mode [style*="background-color: white"],
+body.dark-mode [style*="background: #fff"],
+body.dark-mode [style*="background-color: #fff"],
+body.dark-mode [style*="background: #FFF"],
+body.dark-mode [style*="background-color: #FFF"],
+body.dark-mode [style*="background: #ffffff"],
+body.dark-mode [style*="background-color: #ffffff"],
+body.dark-mode [style*="background: #FFFFFF"],
+body.dark-mode [style*="background-color: #FFFFFF"],
+body.dark-mode [style*="background: rgb(255, 255, 255)"],
+body.dark-mode [style*="background-color: rgb(255, 255, 255)"] {
+  background-color: var(--bg-card) !important;
+}
+
+/* Black text that won't show on dark bg */
+body.dark-mode [style*="color: #000"],
+body.dark-mode [style*="color: #111"],
+body.dark-mode [style*="color: #1E293B"],
+body.dark-mode [style*="color: #333"],
+body.dark-mode [style*="color: #374151"],
+body.dark-mode [style*="color: rgb(0, 0, 0)"] {
+  color: var(--text-heading) !important;
+}
+
+body.dark-mode [style*="color: #64748B"],
+body.dark-mode [style*="color: #6B7280"],
+body.dark-mode [style*="color: #94A3B8"],
+body.dark-mode [style*="color: #9CA3AF"] {
+  color: var(--text-secondary) !important;
+}
+
+/* Light gray backgrounds */
+body.dark-mode [style*="background: #F3F4F6"],
+body.dark-mode [style*="background-color: #F3F4F6"],
+body.dark-mode [style*="background: #F8FAFC"],
+body.dark-mode [style*="background-color: #F8FAFC"],
+body.dark-mode [style*="background: #F1F5F9"],
+body.dark-mode [style*="background-color: #F1F5F9"],
+body.dark-mode [style*="background: #F5F6FA"],
+body.dark-mode [style*="background-color: #F5F6FA"],
+body.dark-mode [style*="background: #F9FAFB"],
+body.dark-mode [style*="background-color: #F9FAFB"] {
+  background-color: var(--bg-input) !important;
+}
+
+/* Border overrides for inline styles */
+body.dark-mode [style*="border-color: #E5E7EB"],
+body.dark-mode [style*="border-color: #E2E8F0"],
+body.dark-mode [style*="border-color: #F3F4F6"],
+body.dark-mode [style*="border: 1px solid #E5E7EB"],
+body.dark-mode [style*="border: 1px solid #E2E8F0"],
+body.dark-mode [style*="border: 1px solid #F1F5F9"] {
+  border-color: var(--border-primary) !important;
+}
+
+/* ============================================================
+   PASTEL ICON BACKGROUNDS (settings / dashboard)
+   ============================================================ */
+
+body.dark-mode .bg-blue-light { background: rgba(59, 130, 246, 0.15) !important; }
+body.dark-mode .bg-green-light { background: rgba(34, 197, 94, 0.15) !important; }
+body.dark-mode .bg-orange-light { background: rgba(245, 158, 11, 0.15) !important; }
+body.dark-mode .bg-purple-light { background: rgba(168, 85, 247, 0.15) !important; }
+body.dark-mode .bg-red-light { background: rgba(239, 68, 68, 0.15) !important; }
+body.dark-mode .bg-yellow-light { background: rgba(234, 179, 8, 0.15) !important; }
+body.dark-mode .bg-pink-light { background: rgba(236, 72, 153, 0.15) !important; }
+body.dark-mode .bg-cyan-light { background: rgba(6, 182, 212, 0.15) !important; }
+body.dark-mode .bg-indigo-light { background: rgba(99, 102, 241, 0.15) !important; }
+
+/* ============================================================
+   PREVENT LIGHT FLASH ON LOAD (FOUC)
+   Apply theme class to <html> before React hydrates.
+   This is handled by the inline script in index.html.
+   ============================================================ */
+
+/* ============================================================
+   DISABLE ANIMATIONS UTILITY
+   ============================================================ */
+
+body.no-animations *,
+body.no-animations *::before,
+body.no-animations *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* ============================================================
+   PREMIUM GLOBAL TOAST NOTIFICATION
+   ============================================================ */
+.hm-toast {
+  position: fixed !important;
+  top: 32px !important;
+  right: 32px !important;
+  bottom: auto !important;
+  left: auto !important;
+  padding: 16px 24px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #0F172A;
+  animation: slideInRight 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  z-index: 99999 !important;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-left: 4px solid #10B981;
+  width: auto !important;
+  min-width: 300px;
+  transform: none !important;
+}
+
+body.dark-mode .hm-toast {
+  background: rgba(30, 41, 59, 0.95);
+  color: #F1F5F9;
+  border-color: rgba(71, 85, 105, 0.5);
+}
+
+.hm-toast-success { border-left-color: #10B981; }
+.hm-toast-info { border-left-color: #3B82F6; }
+.hm-toast-warning { border-left-color: #F59E0B; }
+.hm-toast-error { border-left-color: #EF4444; }
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(50px) scale(0.95); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+/* =========================================
+   DARK MODE OVERRIDES CHO TOÀN BỘ ADMIN
+   ========================================= */
+
+/* --- 1. ADMIN HEADER --- */
+body.dark-mode .admin-header {
+  background-color: #1e293b !important;
+  border-bottom-color: #334155 !important;
+}
+
+body.dark-mode .admin-header-search .admin-search-input {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+body.dark-mode .admin-header-search .admin-search-input:focus {
+  border-color: #f97316 !important;
+}
+
+body.dark-mode .admin-search-shortcut {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #94a3b8 !important;
+}
+
+body.dark-mode .admin-header-profile {
+  border-left-color: #334155 !important;
+}
+
+body.dark-mode .admin-header-profile:hover {
+  background-color: #334155 !important;
+}
+
+body.dark-mode .admin-header-name {
+  color: #f8fafc !important;
+}
+
+body.dark-mode .admin-header-role {
+  color: #94a3b8 !important;
+}
+
+body.dark-mode .admin-header-chevron {
+  color: #94a3b8 !important;
+}
+
+body.dark-mode .admin-icon-btn {
+  color: #cbd5e1 !important;
+}
+
+body.dark-mode .admin-icon-btn:hover {
+  background-color: rgba(249, 115, 22, 0.1) !important;
+  color: #f97316 !important;
+}
+
+body.dark-mode .admin-header-dropdown {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5) !important;
+}
+
+body.dark-mode .admin-dropdown-header strong {
+  color: #f8fafc !important;
+}
+
+body.dark-mode .admin-dropdown-divider {
+  background-color: #334155 !important;
+}
+
+body.dark-mode .admin-dropdown-item {
+  color: #cbd5e1 !important;
+}
+
+body.dark-mode .admin-dropdown-item:hover {
+  background-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+body.dark-mode .admin-dropdown-item.logout {
+  color: #fca5a5 !important;
+}
+
+body.dark-mode .admin-dropdown-item.logout:hover {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+  color: #ef4444 !important;
+}
+
+/* --- 2. ADMIN SIDEBAR --- */
+body.dark-mode .admin-sidebar {
+  background-color: #0f172a !important;
+  border-right-color: #334155 !important;
+}
+
+body.dark-mode .admin-menu-link.active {
+  background: linear-gradient(90deg, rgba(249, 115, 22, 0.15) 0%, rgba(249, 115, 22, 0.05) 100%) !important;
+  color: #F97316 !important;
+  box-shadow: none !important;
+}
+
+body.dark-mode .admin-menu-link:hover::after,
+body.dark-mode .admin-menu-link.expanded::after {
+  background: linear-gradient(90deg, rgba(249, 115, 22, 0.1) 0%, transparent 100%) !important;
+}
+
+body.dark-mode .admin-menu-link {
+  color: #94a3b8 !important;
+}
+body.dark-mode .admin-menu-link:hover,
+body.dark-mode .admin-menu-link.active {
+  color: #f97316 !important;
+}
+body.dark-mode .admin-submenu-link {
+  color: #94a3b8 !important;
+}
+body.dark-mode .admin-submenu-link:hover,
+body.dark-mode .admin-submenu-link.active {
+  color: #f97316 !important;
+}
+body.dark-mode .admin-logo-title {
+  color: #f8fafc !important;
+}
+
+/* --- 3. BẢNG ADMIN (Tables) VÀ THÔNG BÁO --- */
+body.dark-mode .admin-table th {
+  background-color: #0f172a !important;
+  color: #94a3b8 !important;
+  border-bottom-color: #334155 !important;
+}
+body.dark-mode .admin-table td {
+  color: #cbd5e1 !important;
+  border-bottom-color: #334155 !important;
+}
+body.dark-mode .info-title {
+  color: #f8fafc !important;
+}
+
+/* --- 4. CÁC TÙY CHỈNH CHUNG (Inputs, Select, Card) --- */
+body.dark-mode .chart-card,
+body.dark-mode .stat-card,
+body.dark-mode .admin-card,
+body.dark-mode .admin-form-box,
+body.dark-mode .notification-card {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+body.dark-mode .admin-input,
+body.dark-mode .admin-select,
+body.dark-mode .admin-textarea,
+body.dark-mode input[type="text"],
+body.dark-mode textarea {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+body.dark-mode .admin-input:focus,
+body.dark-mode .admin-select:focus,
+body.dark-mode textarea:focus {
+  border-color: #f97316 !important;
+}
+
+body.dark-mode .greeting-title,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+  color: #f8fafc !important;
+}
+
+body.dark-mode .greeting-subtitle,
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode span {
+  color: #cbd5e1 !important;
+}
+
+body.dark-mode .stat-value {
+  color: #f8fafc !important;
+}
+
+body.dark-mode .activity-text {
+  color: #cbd5e1 !important;
+}
+
+/* Fix radio buttons / tabs inside form box (like in Gửi thông báo) */
+body.dark-mode .notification-target-options .target-option.active,
+body.dark-mode .tab-btn.active {
+  background-color: #f97316 !important;
+  color: #ffffff !important;
+  border-color: #f97316 !important;
+}
+body.dark-mode .notification-target-options .target-option {
+  border-color: #334155 !important;
+  color: #94a3b8 !important;
+}
+body.dark-mode .notification-target-options .target-option:hover {
+  background-color: rgba(249, 115, 22, 0.1) !important;
+  color: #f97316 !important;
+}
+
+
+
+/* Default Light Mode Styles for Notification Options */
+.notification-target-options .target-option {
+  background-color: #fff;
+  border-color: #e2e8f0;
+}
+.notification-target-options .target-option.active {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+  border-width: 2px;
+}
+
+/* =========================================
+   FIX SIDEBAR ACTIVE & SPARKLE
+   ========================================= */
+
+/* 1. Xóa hoàn toàn đốm sáng lấp lánh (Sparkle) bị lỗi hiển thị */
+.sidebar-sparkle {
+  display: none !important;
+  animation: none !important;
+  opacity: 0 !important;
+}
+.admin-menu-link:hover .sidebar-sparkle,
+.admin-menu-link.active .sidebar-sparkle {
+  display: none !important;
+}
+
+/* 2. Ép màu đồng bộ cho Item Active (Light & Dark Mode) */
+/* Bắt buộc chữ và icon phải màu Cam, không được dính màu Xanh lam */
+.admin-menu-link.active,
+.admin-menu-link.active * {
+  color: #F97316 !important;
+}
+
+body.dark-mode .admin-menu-link.active {
+  background: linear-gradient(90deg, rgba(249, 115, 22, 0.15) 0%, rgba(249, 115, 22, 0.05) 100%) !important;
+  box-shadow: none !important;
+}
+
+body.dark-mode .admin-menu-link:hover,
+body.dark-mode .admin-menu-link.expanded {
+  color: #F97316 !important;
+}
+body.dark-mode .admin-menu-link:hover *,
+body.dark-mode .admin-menu-link.expanded * {
+  color: #F97316 !important;
+}
+
+/* ==========================================================================
+   HOMEMATCH LUXURY SPARKLE PURCHASE BUTTON ("Mua Nhà" & "Mua Đất")
+   ========================================================================== */
+
+.btn-luxury-purchase {
+  position: relative;
+  width: 100%;
+  padding: 16px 24px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #FFFFFF !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  user-select: none;
+}
+
+/* Button variants */
+.btn-purchase-house {
+  background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 35%, #3B82F6 70%, #6366F1 100%);
+  background-size: 250% 250%;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.45), 
+              0 0 0 1px rgba(255, 255, 255, 0.25) inset,
+              0 0 20px rgba(59, 130, 246, 0.3);
+  animation: houseGradientFlow 4s ease infinite;
+}
+
+.btn-purchase-land {
+  background: linear-gradient(135deg, #047857 0%, #059669 35%, #10B981 70%, #0D9488 100%);
+  background-size: 250% 250%;
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.45), 
+              0 0 0 1px rgba(255, 255, 255, 0.25) inset,
+              0 0 20px rgba(16, 185, 129, 0.3);
+  animation: landGradientFlow 4s ease infinite;
+}
+
+@keyframes houseGradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes landGradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Diagonal Sparkling Light Shimmer Sweep */
+.btn-luxury-purchase .btn-shimmer-sweep {
+  position: absolute;
+  top: -50%;
+  left: -150%;
+  width: 60%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(255, 255, 255, 0.85) 50%,
+    rgba(255, 255, 255, 0) 80%,
+    transparent 100%
+  );
+  transform: rotate(25deg);
+  pointer-events: none;
+  animation: shimmerSweepLoop 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes shimmerSweepLoop {
+  0% { left: -150%; }
+  40% { left: 220%; }
+  100% { left: 220%; }
+}
+
+/* Ambient Pulsing Glow Border */
+.btn-luxury-purchase::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  padding: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.5),
+    rgba(253, 224, 71, 0.9),
+    rgba(255, 255, 255, 0.9),
+    rgba(147, 197, 253, 0.9),
+    rgba(255, 255, 255, 0.5)
+  );
+  background-size: 300% 300%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.7;
+  animation: borderRotate 3.5s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes borderRotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Hover & Active Ultra Effects */
+.btn-luxury-purchase:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.btn-purchase-house:hover {
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.6),
+              0 0 40px rgba(99, 102, 241, 0.5),
+              0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+}
+
+.btn-purchase-land:hover {
+  box-shadow: 0 14px 32px rgba(16, 185, 129, 0.6),
+              0 0 40px rgba(13, 148, 136, 0.5),
+              0 0 0 1px rgba(255, 255, 255, 0.4) inset;
+}
+
+.btn-luxury-purchase:active {
+  transform: translateY(-1px) scale(0.99);
+}
+
+/* Twinkling Golden Star */
+.btn-sparkle-tail {
+  animation: sparkleTwinkle 1.6s ease-in-out infinite alternate;
+  color: #FDE047 !important;
+  filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.8));
+}
+
+@keyframes sparkleTwinkle {
+  0% { transform: scale(0.85) rotate(-15deg); opacity: 0.75; }
+  50% { transform: scale(1.3) rotate(20deg); opacity: 1; filter: drop-shadow(0 0 10px #FDE047); }
+  100% { transform: scale(0.95) rotate(-5deg); opacity: 0.85; }
+}
+
+.btn-cart-icon {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.btn-luxury-purchase:hover .btn-cart-icon {
+  transform: scale(1.25) rotate(-10deg);
+}
+
+/* ============================================================
+   ULTIMATE MOBILE-FIRST SYSTEM & RESPONSIVE STANDARDS
+   HomeMatch Responsive Engine - All Device Form Factors
+   ============================================================ */
+
+/* 1. iOS Safari Auto-Zoom Prevention: Inputs must be at least 16px */
+@media (max-width: 768px) {
+  input[type="text"],
+  input[type="number"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="password"],
+  input[type="search"],
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* 2. Global Touch Targets (Min 44px touch area for interactive elements on mobile) */
+@media (pointer: coarse) or (max-width: 768px) {
+  button, 
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-outline,
+  .set-btn-primary,
+  .set-btn-secondary,
+  .top-nav-link,
+  .icon-btn,
+  .nav-link,
+  .empty-state-btn,
+  .btn-luxury-purchase {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}
+
+/* 3. Safe Area Inset Support (Notch, Dynamic Island, Gesture Bar) */
+@supports (padding: env(safe-area-inset-top)) {
+  .header-top,
+  .admin-header,
+  .db-header {
+    padding-top: calc(14px + env(safe-area-inset-top, 0px));
+    padding-left: calc(16px + env(safe-area-inset-left, 0px));
+    padding-right: calc(16px + env(safe-area-inset-right, 0px));
+  }
+
+  .hm-footer,
+  .footer-section,
+  .admin-sidebar {
+    padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* 4. Responsive Modals & Dialogs (Never overflow small screens) */
+@media (max-width: 768px) {
+  [class*="modal-content"],
+  [class*="Modal-content"],
+  .set-modal,
+  .admin-modal-content,
+  .modal-dialog {
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    max-height: calc(100vh - 48px) !important;
+    margin: 12px auto !important;
+    padding: 16px !important;
+    border-radius: 16px !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* 5. Responsive Toast Notifications */
+@media (max-width: 640px) {
+  .hm-toast,
+  [class*="toast-container"],
+  [class*="ToastContainer"] {
+    top: calc(16px + env(safe-area-inset-top, 0px)) !important;
+    right: 12px !important;
+    left: 12px !important;
+    min-width: 0 !important;
+    width: auto !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+  }
+}
+
+/* 6. Controlled Horizontal Scroll for All Data Tables on Mobile */
+@media (max-width: 1024px) {
+  .table-responsive,
+  .admin-table-container,
+  .orders-table-wrapper,
+  .cart-table-wrapper,
+  table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+
+  table th, 
+  table td {
+    padding: 10px 12px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* 7. Grid Adaptations (1-column on phone, 2-column on tablet) */
+@media (max-width: 640px) {
+  .property-grid,
+  .lands-grid,
+  .design-grid,
+  .news-grid,
+  .featured-grid,
+  .projects-grid,
+  .stats-grid,
+  .architect-grid,
+  [class*="-grid"]:not(.date-grid):not(.calendar-grid):not([class*="compact-grid"]) {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* Stat cards */
+  .db-stats-grid,
+  .admin-stats-grid,
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .db-stats-grid,
+  .admin-stats-grid,
+  .dashboard-stats {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .property-grid,
+  .lands-grid,
+  .design-grid,
+  .news-grid,
+  .featured-grid,
+  .projects-grid,
+  .architect-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 20px !important;
+  }
+}
+
+/* 8. Accessibility: Prefers-Reduced-Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 9. Small Phone Micro-optimizations (320px - 375px) */
+@media (max-width: 375px) {
+  .container {
+    padding: 0 12px !important;
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  .btn, button {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
+
+

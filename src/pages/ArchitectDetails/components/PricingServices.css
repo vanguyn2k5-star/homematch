@@ -1,0 +1,29 @@
+.ps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ps-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ps-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.ps-info .text-muted {
+  color: #94A3B8;
+}
+
+.ps-price {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0F172A;
+}

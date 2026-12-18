@@ -1,0 +1,115 @@
+.area-bottom-promo {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  background: #E0F2FE;
+  min-height: 180px;
+}
+
+.promo-bg-img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  height: 100%;
+  width: auto;
+  opacity: 0.8;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.promo-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #E0F2FE 40%, rgba(224, 242, 254, 0.7) 100%);
+  z-index: 2;
+}
+
+.promo-content {
+  position: relative;
+  z-index: 3;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.promo-left {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+}
+
+.promo-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1E3A8A;
+  margin: 0 0 12px 0;
+}
+
+.promo-desc {
+  font-size: 14px;
+  color: #334155;
+  margin: 0 0 24px 0;
+  line-height: 1.6;
+}
+
+.promo-btn {
+  background: #0F172A;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: fit-content;
+}
+
+.promo-btn:hover {
+  background: #1E293B;
+}
+
+.promo-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  padding-right: 20px;
+}
+
+.promo-brand {
+  font-family: 'Inter', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: #1E3A8A;
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.promo-slogan {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #475569;
+  font-style: italic;
+}
+
+@media (max-width: 900px) {
+  .promo-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+  .promo-right {
+    align-items: flex-start;
+    padding-right: 0;
+  }
+}

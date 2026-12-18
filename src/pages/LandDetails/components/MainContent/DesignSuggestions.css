@@ -1,0 +1,90 @@
+.ld-design-desc {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0 0 20px 0;
+}
+
+.ld-design-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.ld-design-card {
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+  background-color: #FFFFFF;
+}
+
+.ld-design-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.ld-design-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+}
+
+.ld-design-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ld-design-info {
+  padding: 12px;
+}
+
+.ld-design-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 4px 0;
+}
+
+.ld-design-specs {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0 0 8px 0;
+}
+
+.ld-design-cost {
+  font-size: 13px;
+  color: #334155;
+  margin: 0;
+}
+
+.ld-design-cost strong {
+  color: #0F172A;
+}
+
+.ld-design-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.ld-btn-more-designs {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #334155;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ld-btn-more-designs:hover {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
+@media (max-width: 768px) {
+  .ld-design-grid {
+    grid-template-columns: 1fr;
+  }
+}

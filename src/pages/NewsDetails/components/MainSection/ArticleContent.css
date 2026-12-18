@@ -1,0 +1,284 @@
+.ac-wrapper {
+  margin-bottom: 40px;
+}
+
+.ac-cover-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  display: block;
+}
+
+.ac-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #334155;
+  margin-bottom: 24px;
+}
+
+/* TOC */
+.ac-toc {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 40px;
+}
+.ac-toc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+.ac-toc-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0;
+}
+.ac-btn-toggle {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  color: #2563EB;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.ac-toc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 32px;
+}
+.ac-toc-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ac-toc-col a {
+  color: #475569;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+  line-height: 1.5;
+}
+.ac-toc-col a:hover {
+  color: #D97706;
+}
+
+/* Sections */
+.ac-section {
+  margin-bottom: 40px;
+}
+.ac-section h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 16px;
+}
+.ac-section p {
+  font-size: 16px;
+  color: #334155;
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+
+/* Trends Grid */
+.ac-trends-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.ac-trend-card {
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.ac-trend-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.ac-trend-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #FFF7ED;
+  color: #D97706;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+.ac-trend-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 8px;
+}
+.ac-trend-card p {
+  font-size: 13px;
+  color: #64748B;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Carousel Section */
+.ac-subsection-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.ac-subsection-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0;
+}
+.ac-link-more {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #2563EB;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.ac-carousel-wrapper {
+  position: relative;
+  margin-bottom: 24px;
+}
+.ac-carousel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  overflow: hidden;
+}
+.ac-house-card {
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.ac-house-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+.ac-house-info {
+  padding: 12px;
+}
+.ac-house-info h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+.ac-house-meta {
+  font-size: 12px;
+  color: #64748B;
+}
+.ac-carousel-btn {
+  position: absolute;
+  top: 90px;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  color: #475569;
+  z-index: 2;
+}
+.ac-carousel-btn.left {
+  left: -16px;
+}
+.ac-carousel-btn.right {
+  right: -16px;
+}
+.ac-carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+}
+.ac-carousel-dots .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #CBD5E1;
+}
+.ac-carousel-dots .dot.active {
+  background: #D97706;
+}
+
+/* Cost Table */
+.ac-cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.ac-cost-table th, .ac-cost-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #E2E8F0;
+}
+.ac-cost-table th {
+  background: #F8FAFC;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1E293B;
+}
+.ac-cost-table td {
+  font-size: 14px;
+  color: #475569;
+}
+.ac-btn-estimate {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 1px solid #D97706;
+  background: #FFF7ED;
+  color: #D97706;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.ac-btn-estimate:hover {
+  background: #D97706;
+  color: #FFF;
+}
+
+@media (max-width: 768px) {
+  .ac-toc-grid {
+    grid-template-columns: 1fr;
+  }
+  .ac-trends-grid, .ac-carousel {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ac-cost-table th, .ac-cost-table td {
+    padding: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .ac-trends-grid, .ac-carousel {
+    grid-template-columns: 1fr;
+  }
+}

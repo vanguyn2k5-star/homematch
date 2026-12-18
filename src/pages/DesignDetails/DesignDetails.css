@@ -1,0 +1,138 @@
+.design-details-page-v2 {
+  background-color: #F8FAFC;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+.dd-v2-container {
+  width: 100%;
+  padding: 0 24px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.design-breadcrumb-v2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #64748B;
+  padding: 24px 0;
+}
+
+.design-breadcrumb-v2 a {
+  color: #64748B;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.design-breadcrumb-v2 a:hover {
+  color: #0F172A;
+}
+
+.design-breadcrumb-v2 .current {
+  color: #0F172A;
+  font-weight: 500;
+}
+
+.dd-v2-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 32px;
+  align-items: start;
+}
+
+.dd-v2-main {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.dd-v2-top-row {
+  display: grid;
+  grid-template-columns: 65% minmax(0, 1fr);
+  gap: 32px;
+}
+
+.dd-v2-sidebar {
+  position: sticky;
+  top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dd-v2-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.dd-v2-section {
+  scroll-margin-top: 150px;
+}
+
+/* Common block style */
+.dd-v2-block {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid #E2E8F0;
+}
+
+.dd-v2-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .dd-v2-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .dd-v2-sidebar {
+    position: static;
+  }
+
+  .dd-v2-top-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dd-v2-container {
+    padding: 0 12px;
+  }
+
+  .design-breadcrumb-v2 {
+    padding: 14px 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .dd-v2-layout {
+    gap: 16px;
+  }
+
+  .dd-v2-main {
+    gap: 16px;
+  }
+
+  .dd-v2-sections {
+    gap: 16px;
+  }
+
+  .dd-v2-block {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .dd-v2-title {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+}

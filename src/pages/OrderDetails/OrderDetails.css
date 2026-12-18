@@ -1,0 +1,18 @@
+.order-details-page {
+  min-height: 100vh;
+  background-color: #F8FAFC;
+  display: flex;
+  flex-direction: column;
+}
+
+.order-details-body {
+  display: flex;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .order-details-body {
+    flex-direction: column;
+  }
+}

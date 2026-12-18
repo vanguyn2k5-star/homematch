@@ -1,0 +1,104 @@
+.dc-commit {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.dc-commit-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  padding-right: 32px;
+  border-right: 1px solid #BBF7D0;
+}
+
+.dc-commit-icon-main {
+  width: 40px;
+  height: 40px;
+  background: #22C55E;
+  color: #FFFFFF;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dc-commit-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #166534;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.dc-commit-grid {
+  display: flex;
+  gap: 32px;
+  flex: 1;
+}
+
+.dc-commit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1;
+}
+
+.dc-commit-icon {
+  width: 32px;
+  height: 32px;
+  background: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  flex-shrink: 0;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.dc-commit-info h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #166534;
+  margin: 0 0 4px;
+}
+
+.dc-commit-info p {
+  font-size: 12px;
+  color: #14532D;
+  margin: 0;
+  line-height: 1.4;
+}
+
+@media (max-width: 1024px) {
+  .dc-commit {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .dc-commit-head {
+    border-right: none;
+    padding-right: 0;
+    width: 100%;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #BBF7D0;
+  }
+  .dc-commit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .dc-commit-grid {
+    grid-template-columns: 1fr;
+  }
+}

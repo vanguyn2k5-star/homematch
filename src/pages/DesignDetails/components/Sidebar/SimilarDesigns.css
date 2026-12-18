@@ -1,0 +1,91 @@
+.dd-v2-similar-designs {
+  padding: 24px;
+}
+
+.dd-v2-similar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dd-v2-similar-header .dd-v2-block-title {
+  margin: 0;
+}
+
+.view-all-link {
+  font-size: 12px;
+  color: #64748B;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.view-all-link:hover {
+  color: #0F172A;
+}
+
+.dd-v2-similar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.similar-item {
+  display: flex;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.similar-item:hover .similar-title {
+  color: #3B82F6;
+}
+
+.similar-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.similar-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+
+.similar-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 4px 0;
+  transition: color 0.2s;
+}
+
+.similar-specs {
+  font-size: 11px;
+  color: #64748B;
+  margin: 0 0 8px 0;
+}
+
+.similar-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.similar-price {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.similar-rating {
+  font-size: 12px;
+  font-weight: 600;
+  color: #0F172A;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}

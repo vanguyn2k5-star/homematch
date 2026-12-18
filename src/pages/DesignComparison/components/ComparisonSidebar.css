@@ -1,0 +1,178 @@
+.dc-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 80px;
+}
+
+.sidebar-section {
+  padding: 20px 18px 20px 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.section-header h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.edit-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #3B82F6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.req-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.req-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.req-label {
+  color: #666;
+  width: 45%;
+}
+
+.req-value {
+  color: #111;
+  font-weight: 500;
+  width: 55%;
+  text-align: right;
+}
+
+.req-value.text-right {
+  text-align: right;
+}
+
+.filter-desc {
+  font-size: 12px;
+  color: #888;
+  margin: -8px 0 16px 0;
+}
+
+.criteria-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.criteria-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #eaeaea;
+  transition: all 0.2s;
+}
+
+.criteria-item:hover {
+  background-color: #f9f9fa;
+}
+
+.ci-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ci-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+}
+
+.ci-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Custom Checkbox */
+.custom-checkbox {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 4px;
+  position: relative;
+  cursor: pointer;
+  outline: none;
+}
+
+.custom-checkbox:checked {
+  background-color: #3B82F6;
+  border-color: #3B82F6;
+}
+
+.custom-checkbox:checked::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 5px;
+  width: 4px;
+  height: 8px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.tip-card {
+  background-color: #FFFBEB; /* Light yellow */
+  border: 1px solid #FEF3C7;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.tip-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.tip-icon {
+  width: 24px;
+  height: 24px;
+  background-color: #FEF3C7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tip-header h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #D97706; /* Dark yellow/orange */
+  margin: 0;
+}
+
+.tip-card p {
+  font-size: 12px;
+  color: #92400E;
+  margin: 0;
+  line-height: 1.5;
+}

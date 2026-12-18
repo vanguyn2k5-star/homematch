@@ -1,0 +1,132 @@
+.ce-overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.ceo-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.ceo-img {
+  position: relative;
+  width: 90px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.ceo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ceo-img-badge {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background: #F97316;
+  color: #FFFFFF;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ceo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ceo-info h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+}
+.ceo-loc {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #64748B;
+}
+
+.ceo-stats {
+  display: flex;
+  gap: 32px;
+  flex: 1;
+  border-left: 1px solid #F1F5F9;
+  border-right: 1px solid #F1F5F9;
+  padding: 0 32px;
+}
+.ceo-stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ceo-stat-label {
+  font-size: 11px;
+  color: #64748B;
+}
+.ceo-stat-val {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.ceo-action {
+  padding-left: 32px;
+  flex-shrink: 0;
+}
+.ceo-btn-edit {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: #FFFFFF;
+  border: 1px solid #F97316;
+  border-radius: 8px;
+  color: #EA580C;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.ceo-btn-edit:hover {
+  background: #FFF7ED;
+}
+
+@media (max-width: 1024px) {
+  .ce-overview {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .ceo-stats {
+    border: none;
+    padding: 0;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .ceo-action {
+    padding-left: 0;
+    width: 100%;
+  }
+  .ceo-btn-edit {
+    width: 100%;
+    justify-content: center;
+  }
+}

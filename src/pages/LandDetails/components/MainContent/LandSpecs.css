@@ -1,0 +1,48 @@
+.ld-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.ld-spec-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ld-spec-icon {
+  color: #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.ld-spec-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ld-spec-label {
+  font-size: 13px;
+  color: #64748B;
+}
+
+.ld-spec-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0F172A;
+}
+
+@media (max-width: 1024px) {
+  .ld-specs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .ld-specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

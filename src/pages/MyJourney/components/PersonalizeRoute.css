@@ -1,0 +1,62 @@
+.mj-pr-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+}
+
+.mj-pr-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05);
+}
+
+.mj-pr-icon-wrap .text-blue {
+  color: #3B82F6;
+}
+
+.mj-pr-content {
+  flex: 1;
+}
+
+.mj-pr-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 4px 0;
+}
+
+.mj-pr-desc {
+  font-size: 11px;
+  color: #64748B;
+  margin: 0 0 16px 0;
+  line-height: 1.5;
+}
+
+.mj-pr-btn {
+  width: 100%;
+  background: #FFFFFF;
+  color: #3B82F6;
+  border: 1px solid #BFDBFE;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.mj-pr-btn:hover {
+  background: #EFF6FF;
+}

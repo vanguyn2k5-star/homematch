@@ -1,0 +1,205 @@
+/* ============================================
+   FIND MY HOME — PROCESS STEPPER (PREMIUM)
+   ============================================ */
+
+.fmh-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 22px 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-top: -20px;
+  position: relative;
+  z-index: 10;
+}
+
+/* ---- Step ---- */
+.fmh-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.fmh-step-icon-wrap {
+  position: relative;
+}
+
+/* ---- Ring ---- */
+.fmh-step-ring {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.fmh-step-ring.completed {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+}
+
+.fmh-step-ring.active {
+  background: linear-gradient(135deg, #6366F1 0%, #4F46E5 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.3);
+  animation: fmhPulse 2s ease-in-out infinite;
+}
+
+.fmh-step-ring.pending {
+  background: #F1F5F9;
+  color: #94A3B8;
+  border: 2px dashed #CBD5E1;
+}
+
+@keyframes fmhPulse {
+  0%, 100% { box-shadow: 0 4px 14px rgba(99, 102, 241, 0.3); }
+  50% { box-shadow: 0 4px 22px rgba(99, 102, 241, 0.5); }
+}
+
+/* ---- Check badge ---- */
+.fmh-check-badge {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #10B981;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  z-index: 2;
+}
+
+/* ---- Text ---- */
+.fmh-step-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.fmh-step-text h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.fmh-step-text p {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0;
+}
+
+.fmh-step.completed .fmh-step-text h4 {
+  color: #059669;
+}
+
+.fmh-step.completed .fmh-step-text p {
+  color: #10B981;
+}
+
+.fmh-step.pending .fmh-step-text h4 {
+  color: #94A3B8;
+}
+
+.fmh-step.pending .fmh-step-text p {
+  color: #CBD5E1;
+}
+
+/* ---- Connector ---- */
+.fmh-connector {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+  padding: 0 2px;
+}
+
+.fmh-conn-line {
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background: #E2E8F0;
+  transition: background 0.3s ease;
+}
+
+.fmh-connector.done .fmh-conn-line {
+  background: #10B981;
+}
+
+.fmh-connector.half .fmh-conn-line {
+  background: linear-gradient(90deg, #6366F1 50%, #E2E8F0 50%);
+}
+
+.fmh-conn-arrow {
+  color: #CBD5E1;
+  flex-shrink: 0;
+  transition: color 0.3s ease;
+}
+
+.fmh-connector.done .fmh-conn-arrow {
+  color: #10B981;
+}
+
+.fmh-connector.half .fmh-conn-arrow {
+  color: #6366F1;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1200px) {
+  .fmh-stepper {
+    padding: 18px 20px;
+    gap: 6px;
+  }
+  .fmh-step-text h4 {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .fmh-stepper {
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .fmh-step {
+    flex-shrink: 0;
+  }
+  .fmh-connector {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .fmh-stepper {
+    padding: 12px 14px;
+    margin-top: 10px;
+    border-radius: 12px;
+  }
+
+  .fmh-step-ring {
+    width: 32px;
+    height: 32px;
+  }
+
+  .fmh-step-text p {
+    display: none;
+  }
+
+  .fmh-step-text h4 {
+    font-size: 12px;
+  }
+}

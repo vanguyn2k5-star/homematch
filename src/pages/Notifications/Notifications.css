@@ -1,0 +1,22 @@
+.notif-body {
+  height: calc(100vh - 65px);
+  overflow: hidden;
+  background: #F8FAFC;
+}
+
+.notif-body > * {
+  height: 100%;
+}
+
+/* Fix sticky offset causing a gap when inside an overflow:hidden container */
+.notif-body .db-sidebar {
+  top: 0;
+}
+
+@media (max-width: 992px) {
+  .notif-body {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+}

@@ -1,0 +1,56 @@
+.cm-ai-promo {
+  background: #EFF6FF;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.cm-ai-content {
+  flex: 1;
+  max-width: 65%;
+  z-index: 2;
+}
+
+.cm-ai-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 8px 0;
+}
+
+.cm-ai-desc {
+  font-size: 11px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+}
+
+.cm-ai-btn {
+  background: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cm-ai-btn:hover {
+  background: #1D4ED8;
+}
+
+.cm-ai-robot {
+  position: absolute;
+  right: -10px;
+  bottom: -10px;
+  width: 120px;
+  height: auto;
+  z-index: 1;
+}

@@ -1,0 +1,82 @@
+.pd-specs-block {
+  overflow: hidden;
+}
+
+.pd-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.pd-spec-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 10px;
+  background: #FAFBFC;
+  border: 1px solid #F1F5F9;
+  transition: all 0.25s ease;
+}
+
+.pd-spec-item:hover {
+  border-color: #E2E8F0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transform: translateY(-1px);
+}
+
+.pd-spec-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Color variations for icons */
+.pd-spec-icon-blue { background: #EFF6FF; color: #3B82F6; }
+.pd-spec-icon-emerald { background: #ECFDF5; color: #10B981; }
+.pd-spec-icon-teal { background: #F0FDFA; color: #14B8A6; }
+.pd-spec-icon-indigo { background: #EEF2FF; color: #6366F1; }
+.pd-spec-icon-purple { background: #F5F3FF; color: #8B5CF6; }
+.pd-spec-icon-amber { background: #FFFBEB; color: #F59E0B; }
+.pd-spec-icon-cyan { background: #ECFEFF; color: #06B6D4; }
+.pd-spec-icon-orange { background: #FFF7ED; color: #F97316; }
+.pd-spec-icon-green { background: #F0FDF4; color: #22C55E; }
+.pd-spec-icon-rose { background: #FFF1F2; color: #F43F5E; }
+.pd-spec-icon-slate { background: #F8FAFC; color: #64748B; }
+
+.pd-spec-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pd-spec-label {
+  font-size: 12px;
+  color: #94A3B8;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.pd-spec-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+@media (max-width: 1024px) {
+  .pd-specs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .pd-specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

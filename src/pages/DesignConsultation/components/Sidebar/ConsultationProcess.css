@@ -1,0 +1,94 @@
+.dc-process-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.dc-process-item {
+  display: flex;
+  gap: 16px;
+}
+
+.dc-process-main-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1E293B;
+  margin: 0 0 24px;
+}
+
+.dc-process-icon-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dc-process-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #E0E7FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow: 0 0 0 3px #F8FAFC;
+}
+.dc-process-icon::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background: #3B82F6;
+  border-radius: 50%;
+  border: 2px solid #FFF;
+}
+
+.dc-process-line {
+  width: 1.5px;
+  flex: 1;
+  background: #60A5FA;
+  position: relative;
+  margin: 6px 0 8px;
+  min-height: 26px;
+}
+.dc-process-line::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: -3px;
+  border-left: 3.5px solid transparent;
+  border-right: 3.5px solid transparent;
+  border-top: 4px solid #60A5FA;
+}
+
+.dc-process-info {
+  padding-bottom: 24px;
+}
+.dc-process-item:last-child .dc-process-info {
+  padding-bottom: 0;
+}
+
+.dc-process-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.dc-process-num {
+  font-size: 14px;
+  font-weight: 800;
+  color: #1E3A8A;
+}
+
+.dc-process-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E3A8A;
+}
+
+.dc-process-desc {
+  font-size: 13px;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.5;
+}

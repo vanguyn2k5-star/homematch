@@ -1,0 +1,201 @@
+.dc-page {
+  background: #F8FAFC;
+  min-height: 100vh;
+  padding-bottom: 0;
+}
+.dc-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Breadcrumb */
+.dc-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 0 12px;
+  font-size: 13px;
+  color: #64748B;
+}
+.dc-breadcrumb a { color: #64748B; text-decoration: none; }
+.dc-breadcrumb a:hover { color: #3B82F6; }
+.dc-breadcrumb span { font-weight: 600; color: #0F172A; }
+
+/* Header */
+.dc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+.dc-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 6px;
+}
+.dc-subtitle {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0;
+}
+.dc-header-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  padding: 12px 24px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.dc-header-badge::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.6) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+  animation: shimmer-header 3s infinite;
+}
+
+.dc-badge-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #FFF7ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #EA580C;
+}
+
+.dc-badge-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dc-badge-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.dc-badge-subtitle {
+  font-size: 12px;
+  color: #64748B;
+}
+
+/* Content 2-col */
+.dc-content {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+.dc-main {
+  flex: 0 0 63%;
+  max-width: 63%;
+}
+.dc-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Shared form block */
+.dc-block {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.dc-block:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.08);
+  border-color: #CBD5E1;
+}
+.dc-block-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+/* Form Elements */
+.dc-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+  display: block;
+}
+.dc-label .dc-req { color: #EF4444; }
+.dc-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0F172A;
+  background: #FFFFFF;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.dc-input:focus { border-color: #3B82F6; }
+.dc-input::placeholder { color: #94A3B8; }
+.dc-select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0F172A;
+  background: #FFFFFF;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2364748B' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+}
+.dc-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0F172A;
+  resize: vertical;
+  min-height: 72px;
+  outline: none;
+  font-family: inherit;
+}
+.dc-textarea:focus { border-color: #3B82F6; }
+
+/* Row helpers */
+.dc-row { display: flex; gap: 16px; margin-bottom: 16px; }
+.dc-col { flex: 1; }
+.dc-row-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+.dc-row-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 16px; }
+
+@media (max-width: 1024px) {
+  .dc-content { flex-direction: column; }
+  .dc-main { flex: 0 0 100%; max-width: 100%; }
+  .dc-header { flex-direction: column; gap: 12px; }
+}

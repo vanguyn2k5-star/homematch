@@ -1,0 +1,88 @@
+.dd-v2-consultation-card {
+  background-color: #F1F5F9;
+  border: none;
+  padding: 24px;
+}
+
+.dd-v2-consultation-card .dd-v2-block-title {
+  margin-bottom: 8px;
+}
+
+.consultation-desc {
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 20px 0;
+}
+
+.btn-chat-architect {
+  width: 100%;
+  padding: 12px;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: background-color 0.2s;
+}
+
+.btn-chat-architect:hover {
+  background-color: #1E293B;
+}
+
+.btn-ask-ai {
+  width: 100%;
+  padding: 12px;
+  background-image: linear-gradient(135deg, #3B82F6, #8B5CF6);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: opacity 0.2s;
+}
+
+.btn-ask-ai:hover {
+  opacity: 0.9;
+}
+
+.consultation-social-proof {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar-group {
+  display: flex;
+}
+
+.avatar-group img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #F1F5F9;
+  object-fit: cover;
+  margin-left: -8px;
+}
+
+.avatar-group img:first-child {
+  margin-left: 0;
+}
+
+.proof-text {
+  font-size: 11px;
+  color: #64748B;
+}

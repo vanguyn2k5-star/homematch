@@ -1,0 +1,141 @@
+.fmh-hero-section {
+  position: relative;
+  background-color: #f8f9fa; /* Base color matching page */
+  padding-top: 24px;
+  padding-bottom: 40px; /* Space for the stepper to overlap or sit nicely */
+}
+
+.fmh-hero-background {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  background-image: url('/images/find_my_home_hero_bg.png'); /* AI Generated twilight modern house */
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  border-bottom-left-radius: 40px; /* Slight curve seen in some designs, or just straight */
+  mask-image: linear-gradient(to right, transparent, black 40%);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 40%);
+}
+
+
+
+.fmh-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 16px;
+}
+
+.fmh-breadcrumb {
+  font-size: 13px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.fmh-breadcrumb .separator {
+  color: #ccc;
+  font-size: 11px;
+}
+
+.fmh-bc-link {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.fmh-bc-link:hover {
+  color: #3B82F6;
+}
+
+.fmh-breadcrumb .current {
+  color: #111;
+  font-weight: 500;
+}
+
+.fmh-title-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.fmh-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.fmh-ai-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #f0f0ff 0%, #e0e7ff 100%);
+  color: #5b4dff; /* Purple matching AI */
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid rgba(91, 77, 255, 0.2);
+  box-shadow: 0 0 15px rgba(91, 77, 255, 0.2);
+  position: relative;
+  overflow: hidden;
+  animation: badgePulse 2.5s infinite alternate;
+}
+
+@keyframes badgePulse {
+  0% { box-shadow: 0 0 10px rgba(91, 77, 255, 0.2); transform: scale(1); }
+  100% { box-shadow: 0 0 20px rgba(91, 77, 255, 0.5); transform: scale(1.02); }
+}
+
+.fmh-ai-badge::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.8), transparent);
+  transform: skewX(-20deg);
+  animation: badgeShine 3s infinite;
+}
+
+@keyframes badgeShine {
+  0% { left: -100%; }
+  20% { left: 200%; }
+  100% { left: 200%; }
+}
+
+.fmh-sparkle-icon {
+  animation: sparkleTwinkle 1.5s infinite;
+}
+
+@keyframes sparkleTwinkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(0.8); }
+}
+
+.fmh-desc {
+  font-size: 16px;
+  color: #4a4a4a;
+  margin: 0;
+  max-width: 500px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .fmh-hero-background {
+    width: 100%;
+    mask-image: linear-gradient(to top, transparent, black 40%);
+    -webkit-mask-image: linear-gradient(to top, transparent, black 40%);
+  }
+  .fmh-hero-overlay {
+    background: linear-gradient(180deg, #f8f9fa 30%, rgba(248, 249, 250, 0.4) 100%);
+  }
+}

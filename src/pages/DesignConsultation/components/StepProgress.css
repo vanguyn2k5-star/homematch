@@ -1,0 +1,173 @@
+.dc-steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 22px 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-bottom: 24px;
+}
+
+.dc-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.dc-step-icon-wrap {
+  position: relative;
+}
+
+.dc-step-num {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.dc-step-num.completed {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+}
+
+.dc-step-num.active {
+  background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(249, 115, 22, 0.3);
+  animation: dcStepPulse 2s ease-in-out infinite;
+}
+
+.dc-step-num.pending {
+  background: #F1F5F9;
+  color: #94A3B8;
+  border: 2px dashed #CBD5E1;
+}
+
+@keyframes dcStepPulse {
+  0%, 100% { box-shadow: 0 4px 14px rgba(249, 115, 22, 0.3); }
+  50% { box-shadow: 0 4px 22px rgba(249, 115, 22, 0.5); }
+}
+
+.dc-step-check {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #10B981;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  z-index: 2;
+}
+
+.dc-step-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.dc-step-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0F172A;
+  white-space: nowrap;
+}
+
+.dc-step-desc {
+  font-size: 12px;
+  color: #64748B;
+}
+
+.dc-step.completed .dc-step-title {
+  color: #059669;
+}
+
+.dc-step.completed .dc-step-desc {
+  color: #10B981;
+}
+
+.dc-step.pending .dc-step-title {
+  color: #94A3B8;
+}
+
+.dc-step.pending .dc-step-desc {
+  color: #CBD5E1;
+}
+
+.dc-step-connector {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1 1 auto;
+  padding: 0 16px;
+}
+
+.dc-step-conn-line {
+  flex: 1;
+  height: 2px;
+  border-radius: 2px;
+  background: #E2E8F0;
+  transition: background 0.3s ease;
+}
+
+.dc-step-connector.done .dc-step-conn-line {
+  background: #10B981;
+}
+
+.dc-step-connector.half .dc-step-conn-line {
+  background: linear-gradient(90deg, #F97316 50%, #E2E8F0 50%);
+}
+
+.dc-step-conn-arrow {
+  color: #CBD5E1;
+  flex-shrink: 0;
+  transition: color 0.3s ease;
+}
+
+.dc-step-connector.done .dc-step-conn-arrow {
+  color: #10B981;
+}
+
+.dc-step-connector.half .dc-step-conn-arrow {
+  color: #F97316;
+}
+
+@media (max-width: 1200px) {
+  .dc-steps {
+    padding: 18px 20px;
+    gap: 6px;
+  }
+  .dc-step-title {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .dc-steps {
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 10px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .dc-step {
+    flex-shrink: 0;
+  }
+  .dc-step-connector {
+    flex-shrink: 0;
+    min-width: 40px;
+  }
+}

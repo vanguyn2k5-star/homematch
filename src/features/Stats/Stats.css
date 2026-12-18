@@ -1,0 +1,123 @@
+.stats-section {
+  padding: 0 0 40px;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 50px;
+  padding: 16px 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border: 1px solid #F3F4F6;
+  margin-top: -30px;
+  position: relative;
+  z-index: 10;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex: 1;
+  padding: 0 16px;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: max-content;
+}
+
+.stat-item:not(:last-child) {
+  border-right: 1px solid #E5E7EB;
+}
+
+.stat-icon-wrapper {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #F9FAFB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #F3F4F6;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 2px;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #6B7280;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   STATS RESPONSIVE & MOBILE-FIRST SYSTEM (BALANCED 2X2 GRID)
+   ============================================================ */
+
+@media (max-width: 992px) {
+  .stats-section {
+    padding: 0 0 24px;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 16px;
+    padding: 16px 12px;
+    margin-top: 10px;
+    gap: 12px;
+  }
+
+  .stat-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+    padding: 10px 6px;
+    border: 1px solid #F1F5F9;
+    border-radius: 12px;
+    background: #FAFAFA;
+  }
+
+  .stat-item:not(:last-child) {
+    border-right: 1px solid #F1F5F9;
+  }
+
+  .stat-icon-wrapper {
+    width: 44px;
+    height: 44px;
+  }
+
+  .stat-icon-wrapper svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .stat-info {
+    align-items: center;
+    min-width: 0;
+  }
+
+  .stat-value {
+    font-size: 20px;
+    color: #D97706;
+  }
+
+  .stat-label {
+    font-size: 11px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.3;
+  }
+}

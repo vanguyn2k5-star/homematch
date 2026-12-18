@@ -1,0 +1,99 @@
+.dc-footer-banner {
+  background-color: #fdfdfd;
+  border-top: 1px solid #eaeaea;
+  padding: 24px 0;
+  margin-top: 40px;
+}
+
+.banner-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banner-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.banner-icon-shield {
+  width: 44px;
+  height: 44px;
+  background-color: #FEF3C7; /* yellow background */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-text h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 4px 0;
+}
+
+.banner-text p {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.banner-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-chat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid #ccc;
+  color: #333;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-chat:hover {
+  background: #f9f9f9;
+}
+
+.btn-submit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0d142b;
+  border: 1px solid #0d142b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-submit:hover {
+  background: #1a2240;
+}
+
+@media (max-width: 768px) {
+  .banner-inner {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .banner-actions {
+    width: 100%;
+  }
+  .banner-actions button {
+    flex: 1;
+    justify-content: center;
+  }
+}

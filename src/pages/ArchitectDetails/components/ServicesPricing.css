@@ -1,0 +1,70 @@
+.services-pricing-section {
+  /* Inherits from .architect-section */
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background-color: #fafafa;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.service-item:hover {
+  border-color: #e0e0e0;
+  background-color: #f5f5f5;
+}
+
+.service-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  flex-shrink: 0;
+}
+
+.service-item:hover .service-icon-wrapper {
+  color: #ff6600;
+  background-color: #fff3eb;
+}
+
+.service-info {
+  flex-grow: 1;
+}
+
+.service-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 4px 0;
+}
+
+.service-desc {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+.service-price {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff6600;
+  white-space: nowrap;
+}
+
+.service-price.highlight {
+  color: #e53935; /* Different color for 'Liên hệ' based on typical patterns, or keep orange */
+}
