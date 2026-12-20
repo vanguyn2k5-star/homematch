@@ -1,5 +1,7 @@
 # HomeMatch
 
+> **Muốn xem nhanh trong 2 phút:** [Use case tổng thể](#use-case-tổng-thể) · [Activity đặt hàng](#activity-đặt-hàng) · [ERD](#erd)
+
 **HomeMatch** là nền tảng web bất động sản tích hợp trợ lý AI giúp người dùng tìm kiếm nhà ở, đất nền, tham khảo mẫu thiết kế kiến trúc, ước tính chi phí xây dựng và đặt mua gói thiết kế trực tuyến. Hệ thống phục vụ khách tìm hiểu thông tin, người dùng có tài khoản (`User`), và quản trị viên (`Admin`) vận hành nội dung trên một giao diện thống nhất.
 
 ---
@@ -35,7 +37,7 @@
 | Chức năng | Mô tả | Cách dùng |
 |---|---|---|
 | Đăng ký & Đăng nhập đa phương thức | Hỗ trợ Email/Mật khẩu (JWT), Google OAuth, Facebook OAuth và Passkey/Face ID (WebAuthn). | Vào `/dang-nhap` hoặc `/dang-ky`; thiết lập Passkey trong phần Cài đặt tài khoản. |
-| Giỏ hàng & Thanh toán VietQR | Thêm gói thiết kế/dịch vụ vào giỏ, áp dụng mã giảm giá và tạo đơn hàng kèm mã QR chuyển khoản. | Chọn sản phẩm -> `/gio-hang` -> `/thanh-toan` -> quét QR hoặc xác nhận thanh toán. |
+| Giỏ hàng & Thanh toán VietQR | Thêm gói thiết kế/dịch vụ vào giỏ, áp dụng mã giảm giá và tạo đơn hàng kèm mã QR chuyển khoản (xác nhận thanh toán ghi nhận thủ công trong DB, chưa kết nối ngân hàng thật). | Chọn sản phẩm -> `/gio-hang` -> `/thanh-toan` -> quét QR và bấm xác nhận thanh toán. |
 | Đặt lịch tư vấn & Lưu phương án AI | Gửi yêu cầu tư vấn theo BĐS/thiết kế và lưu phương án nhà do AI đề xuất (`HouseProposals`). | Vào `/yeu-cau-tu-van` hoặc lưu phương án trên `/ai-home-advisor`. |
 | Trò chuyện thời gian thực & Thông báo | Nhắn tin 1-1 với người dùng/kiến trúc sư và nhận thông báo tức thời qua Socket.io. | Mở `/dashboard/tin-nhan` và `/dashboard/thong-bao`. |
 | Quản lý dự án & Nhà ở | Theo dõi dự án xây dựng, công việc (`Tasks`), ngôi nhà sở hữu và hành trình mua nhà. | Vào `/my-projects`, `/my-home`, `/my-journey`. |
@@ -53,6 +55,104 @@
 - **Cài đặt người dùng (`UserSettings`) & Cộng tác dự án (`ProjectMembers`):** Đã có bảng trong SQL Server, chưa có route API thao tác trực tiếp.
 - **Virtual Tour API (`/api/v1/virtual-tours/*`):** Backend đã có route đọc tour từ DB, giao diện hiện ưu tiên dữ liệu asset/mock tích hợp sẵn.
 - **Tạo đánh giá/ticket từ phía người dùng & Cổng đăng tin riêng cho `Architect`/`Seller`:** Hiện việc tạo/duyệt tin tập trung qua cổng Admin.
+- **Tích hợp cổng thanh toán / webhook ngân hàng thật:** Hiện hệ thống tạo ảnh VietQR và cập nhật trạng thái thanh toán thủ công/giả lập trong SQL Server (`POST /api/v1/orders/:id/pay`), chưa kiểm tra giao dịch với ngân hàng thật.
+
+---
+
+## Phân tích và thiết kế
+
+Các sơ đồ dưới đây do tác giả tự vẽ bằng **Astah** (file gốc `.asta` và `.dm2` lưu trong [`docs/thiet-ke/file-goc/`](docs/thiet-ke/file-goc/)). Đây là tài liệu phân tích thiết kế hệ thống; một số phần mở rộng trong database và giao diện (như `VirtualTours` API, `UserSettings`, `Wallets`, `ProjectMembers`) mới dừng ở mức bảng/route hoặc dữ liệu mẫu trên trình duyệt so với bản web hiện tại.
+
+### Use case tổng thể
+
+![Use case tổng thể hệ thống HomeMatch](docs/thiet-ke/use-case/uc-tong-the.png)
+
+[Mở ảnh Use case tổng thể kích thước đầy đủ](docs/thiet-ke/use-case/uc-tong-the.png)
+
+<details>
+<summary>Xem 8 sơ đồ Use case chi tiết theo từng phân hệ</summary>
+
+1. **Khám phá nhà, đất và thiết kế** — Thể hiện luồng Khách vãng lai xem/lọc nhà bán, đất nền, thiết kế (mở rộng xem tour 360, so sánh, tùy chỉnh), khám phá khu vực, bản đồ, kiến trúc sư và Người dùng theo dõi kiến trúc sư.
+   ![Use case Khám phá nhà đất và thiết kế](docs/thiet-ke/use-case/uc-kham-pha-nha-dat.png)
+
+2. **Tư vấn và AI** — Thể hiện tương tác giữa Khách vãng lai/Người dùng với `Ollama(LLM)` qua HomematchAI, AI Home Advisor (mở rộng lưu phương án), dự toán chi phí, và đặt lịch/xem yêu cầu tư vấn.
+   ![Use case Tư vấn và AI](docs/thiet-ke/use-case/uc-tu-van-va-ai.png)
+
+3. **Xác nhận và tài khoản** — Thể hiện đăng ký email, đăng nhập mở rộng qua `Google (OAuth)`, `Facebook (OAuth)`, Passkey/Face ID, và quản lý hồ sơ/bảo mật.
+   ![Use case Xác nhận và tài khoản](docs/thiet-ke/use-case/uc-xac-nhan-va-tai-khoan.png)
+
+4. **Giỏ hàng, đơn hàng và thanh toán** — Thể hiện Người dùng quản lý giỏ hàng, đặt hàng (mở rộng áp mã giảm giá), thanh toán VietQR (bao gồm kiểm tra trạng thái thanh toán), hủy đơn và xem lịch sử đơn hàng.
+   ![Use case Giỏ hàng đơn hàng và thanh toán](docs/thiet-ke/use-case/uc-gio-hang-don-hang-thanh-toan.png)
+
+5. **Dự án, nội dung và giao tiếp** — Thể hiện Khách đọc tin tức và Người dùng quản lý dự án, ngôi nhà, hành trình sở hữu nhà, nhắn tin 1-1 và xem thông báo.
+   ![Use case Dự án nội dung và giao tiếp](docs/thiet-ke/use-case/uc-du-an-noi-dung-giao-tiep.png)
+
+6. **Quản trị nghiệp vụ** — Thể hiện Quản trị viên (admin) xử lý đơn hàng, thanh toán (mở rộng hoàn tiền), yêu cầu tư vấn, dự án, giám sát tin nhắn, đánh giá và hỗ trợ (ticket).
+   ![Use case Quản trị nghiệp vụ](docs/thiet-ke/use-case/uc-quan-tri-nghiep-vu.png)
+
+7. **Quản trị nội dung** — Thể hiện Quản trị viên đăng nhập quản trị, xem thống kê/báo cáo, quản lý và duyệt nhà bán, đất nền, thiết kế, kiến trúc sư, bài viết và người dùng.
+   ![Use case Quản trị nội dung](docs/thiet-ke/use-case/uc-quan-tri-noi-dung.png)
+
+8. **Quản trị hệ thống** — Thể hiện Quản trị viên giám sát AI và dự đoán, gửi thông báo hàng loạt, cấu hình hệ thống và xem nhật ký kiểm toán.
+   ![Use case Quản trị hệ thống](docs/thiet-ke/use-case/uc-quan-tri-he-thong.png)
+
+</details>
+
+### Activity đặt hàng
+
+![Activity Đặt hàng](docs/thiet-ke/activity/act-dat-hang.png)
+
+**Quy tắc nghiệp vụ rút ra (đã xác minh trong `cart.service.js`, `orders.service.js`):**
+- Thêm vào giỏ hàng yêu cầu JWT hợp lệ (thiếu trả `401`); giá sản phẩm được lấy từ CSDL và cộng dồn số lượng nếu trùng.
+- Mã giảm giá được kiểm tra ở backend (`HOMEMATCH10`, `WELCOME2026`, `KIENTRUCVIP`); mã sai thì mức giảm bằng `0`.
+- Khi đặt hàng, hệ thống đối chiếu lại giá từng sản phẩm từ CSDL, từ chối nếu giỏ trống hoặc tổng tiền `<= 0`.
+- Tạo đơn `PendingPayment`, `OrderItems`, `Payments` (`Pending`), `OrderStatusHistory` và xóa sản phẩm đã đặt khỏi `CartItems` trong cùng một SQL Transaction (`rollback` nếu lỗi).
+
+### Activity thanh toán và xử lý đơn hàng
+
+![Activity Thanh toán và xử lý thanh toán](docs/thiet-ke/activity/act-thanh-toan-va-xu-ly-thanh-toan.png)
+
+**Quy tắc nghiệp vụ rút ra (đã xác minh trong `orders.service.js`, `payments.service.js`):**
+- Không cho phép hủy đơn đã ở trạng thái `Completed`; các trạng thái khác chuyển sang `Cancelled` và ghi `OrderStatusHistory`.
+- Không cho phép thanh toán đơn đã `Cancelled`; nếu đơn đã `Paid` hoặc `Completed` thì trả lại đơn hiện tại (không xử lý trùng).
+- Việc xác nhận thanh toán (`POST /api/v1/orders/:id/pay` và `GET /api/v1/orders/:id/verify-payment`) hiện ghi nhận thủ công/giả lập trong SQL Server (`Orders = Paid`, `Payments = Success`), chưa kết nối kiểm tra giao dịch với ngân hàng thật.
+- Quản trị viên có thể đổi trạng thái đơn sang `Completed` hoặc hoàn tiền (`Payments = Refunded`, `Orders = Cancelled`, ghi chú `[Hoàn tiền]`).
+
+### ERD
+
+![ERD HomeMatch](docs/thiet-ke/erd/erd-homematch.png)
+
+| Bảng | Vai trò |
+|---|---|
+| `Users` | Lưu tài khoản người dùng, phân quyền (`Role`), OAuth (`GoogleId`, `FacebookId`) và challenge Passkey |
+| `Areas` | Lưu thông tin khu vực địa lý gắn với bất động sản |
+| `Properties` | Lưu tin đăng nhà bán/bất động sản của người bán |
+| `Designs` | Lưu mẫu thiết kế kiến trúc (`ArchitectId` tham chiếu `Users.UserId`) |
+| `VirtualTours` | Lưu cấu hình tour tham quan ảo 360° gắn với BĐS hoặc thiết kế |
+| `ConsultationRequests` | Lưu yêu cầu đặt lịch tư vấn của người dùng |
+| `Carts` | Lưu giỏ hàng cá nhân của từng người dùng |
+| `CartItems` | Lưu các sản phẩm thiết kế/dịch vụ trong giỏ hàng |
+| `Orders` | Lưu đơn hàng và trạng thái xử lý (`PendingPayment`, `Paid`, `Completed`, `Cancelled`) |
+| `OrderItems` | Lưu chi tiết sản phẩm và đơn giá tại thời điểm đặt |
+| `Payments` | Lưu giao dịch thanh toán gắn với từng đơn hàng |
+| `HouseProposals` | Lưu phương án nhà ở do AI Home Advisor đề xuất cho người dùng |
+
+> **Lưu ý đồng bộ:** ERD thể hiện phần lõi (12 bảng); database thực tế trong `backend/database/` còn các bảng: `WebAuthnCredentials`, `PropertyImages`, `Lands`, `LandImages` *(trong service)*, `DesignImages`, `ArchitectProfiles`, `ArchitectFollows`, `VirtualTourScenes`, `VirtualTourHotspots`, `Projects`, `Tasks`, `ProjectMembers`, `Homes`, `MyJourney`, `OrderStatusHistory`, `Wallets`, `Transactions`, `Favorites`, `Messages`, `Notifications`, `SupportTickets`, `Articles`, `Reviews`, `AILogs`, `UserSettings`, `SystemSettings`, `AuditLogs`. Ngoài ra `VirtualTours.PropertyId` và `VirtualTours.DesignId` trong SQL chưa khai báo `FOREIGN KEY` cứng.
+
+### Đối chiếu thiết kế và hiện thực
+
+| Use case | Trạng thái |
+|---|---|
+| Xem/lọc nhà bán, đất nền, thiết kế, bản đồ, khu vực, kiến trúc sư, tin tức | Đã hiện thực |
+| So sánh & tùy chỉnh thiết kế, theo dõi kiến trúc sư | Đã hiện thực |
+| Chat HomematchAI, AI Home Advisor, lưu/xem phương án AI, dự toán xây nhà, đặt lịch tư vấn | Đã hiện thực |
+| Đăng ký/Đăng nhập Email, Google, Facebook, Passkey (WebAuthn) | Đã hiện thực |
+| Quản lý giỏ hàng, đặt hàng, áp mã giảm giá, hủy đơn, xem lịch sử đơn | Đã hiện thực |
+| Nhắn tin 1-1, xem thông báo (Socket.io), quản lý ngôi nhà, hành trình sở hữu nhà | Đã hiện thực |
+| Các chức năng quản trị nghiệp vụ, nội dung và hệ thống (`/admin/*`) | Đã hiện thực |
+| Xem tour 360° | Một phần *(backend có `/virtual-tours/*`, frontend dùng dữ liệu asset tích hợp)* |
+| Thanh toán đơn hàng (VietQR) & kiểm tra trạng thái | Một phần *(tạo QR và xác nhận thủ công/giả lập trong DB, chưa nối ngân hàng thật)* |
+| Quản lý hồ sơ và bảo mật / Quản lý dự án | Một phần *(bảng `UserSettings`, `ProjectMembers` chưa có API backend)* |
 
 ---
 
